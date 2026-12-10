@@ -32,6 +32,8 @@ class AppearanceFlowTest {
         compose.onNodeWithTag("manual_screen").assertExists()
         compose.onNodeWithTag("nav_${R.id.navigation_settings}").performClick()
         compose.onNodeWithTag("connection_screen").assertExists()
+        compose.onNodeWithTag("nav_${R.id.navigation_voice}").performClick().assertIsSelected()
+        compose.onNodeWithTag("voice_actor_selector").assertIsDisplayed().assertTextContains("Zephyr")
         compose.onNodeWithTag("nav_${R.id.navigation_selfie}").performClick()
         compose.onNodeWithTag("selfie_screen").assertExists()
         compose.onNodeWithTag("nav_${R.id.navigation_about}").performClick()

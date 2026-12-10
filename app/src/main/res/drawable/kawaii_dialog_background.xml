@@ -1,0 +1,6 @@
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/kawaii_dialog_surface" />
+    <corners android:radius="28dp" />
+    <stroke android:width="5dp" android:color="@color/kawaii_dialog_outline" />
+    <padding android:left="8dp" android:top="8dp" android:right="8dp" android:bottom="8dp" />
+</shape>

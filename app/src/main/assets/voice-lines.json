@@ -1,0 +1,342 @@
+[
+  {
+    "id": "kw_intro",
+    "text": "撮影スタート！位置についてね！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_pose_lead_first",
+    "text": "さいしょのポーズ！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_count_3",
+    "text": "さん！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_count_2",
+    "text": "に！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_count_1",
+    "text": "いち！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_cheese",
+    "text": "はいチーズ！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_last",
+    "text": "ラスト1枚！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_af_fail",
+    "text": "あれれ？つぎいこ！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_done",
+    "text": "おつかれさま！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_stop",
+    "text": "ストップ！また撮ろうね！",
+    "category": "flow"
+  },
+  {
+    "id": "kw_shots_5",
+    "text": "5回ぜんぶパシャッとできたよ！",
+    "category": "result"
+  },
+  {
+    "id": "kw_shots_4",
+    "text": "4回パシャッとできたよ！",
+    "category": "result"
+  },
+  {
+    "id": "kw_shots_3",
+    "text": "3回パシャッとできたよ！",
+    "category": "result"
+  },
+  {
+    "id": "kw_shots_2",
+    "text": "2回パシャッとできたよ！",
+    "category": "result"
+  },
+  {
+    "id": "kw_shots_1",
+    "text": "1回パシャッとできたよ！",
+    "category": "result"
+  },
+  {
+    "id": "kw_shots_0",
+    "text": "あれれ1回もパシャッとできなかった。カメラを確認してね。",
+    "category": "result"
+  },
+  {
+    "id": "kw_pose_01",
+    "text": "ピース！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_02",
+    "text": "ダブルピース！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_03",
+    "text": "ハートつくって！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_04",
+    "text": "ゆびハート！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_05",
+    "text": "りょうてでハート！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_06",
+    "text": "うわめづかい！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_07",
+    "text": "ほっぺに手！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_08",
+    "text": "ほおづえ！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_09",
+    "text": "よこがおいこ！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_10",
+    "text": "ふりかえって！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_11",
+    "text": "ねこポーズ！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_12",
+    "text": "うさみみ！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_13",
+    "text": "ジャンプ！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_14",
+    "text": "へんがおチャンス！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_15",
+    "text": "キメがおで！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_16",
+    "text": "ウインク！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_17",
+    "text": "なげキッス！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_18",
+    "text": "かんがえるひと！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_19",
+    "text": "びっくりがお！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_20",
+    "text": "ぷんぷんがお！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_21",
+    "text": "ねたふり！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_22",
+    "text": "そらをみあげて！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_23",
+    "text": "手をふって！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_24",
+    "text": "かみをふわっと！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_25",
+    "text": "手でフレーム！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_26",
+    "text": "グーであご！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_27",
+    "text": "しゃがんで！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_28",
+    "text": "せのびして！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_29",
+    "text": "くるっとまわって！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_30",
+    "text": "おすましがお！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_31",
+    "text": "おおわらい！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_pose_32",
+    "text": "ガッツポーズ！",
+    "category": "pose"
+  },
+  {
+    "id": "kw_praise_01",
+    "text": "かわいいっ！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_02",
+    "text": "てんさい！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_03",
+    "text": "さいこう！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_04",
+    "text": "もれてる！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_05",
+    "text": "いいね！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_06",
+    "text": "ゆうしょう！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_07",
+    "text": "ばえ！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_08",
+    "text": "すき！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_09",
+    "text": "きせきのいちまい！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_10",
+    "text": "アイドルかな？",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_11",
+    "text": "モデルさん？",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_12",
+    "text": "ひゃくてん！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_13",
+    "text": "せかいいち！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_14",
+    "text": "とうとい！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_15",
+    "text": "きゅん！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_16",
+    "text": "ナイスポーズ！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_17",
+    "text": "かみってる！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_18",
+    "text": "かんぺき！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_19",
+    "text": "ひょうしいけるよ！",
+    "category": "praise"
+  },
+  {
+    "id": "kw_praise_20",
+    "text": "もういちまいいこ！",
+    "category": "praise"
+  }
+]

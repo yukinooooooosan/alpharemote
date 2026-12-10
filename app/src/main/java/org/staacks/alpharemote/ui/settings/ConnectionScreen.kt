@@ -1,13 +1,21 @@
 package org.staacks.alpharemote.ui.settings
 
 import androidx.compose.foundation.layout.*
+import androidx.compose.foundation.background
+import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.*
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.platform.testTag
 import androidx.compose.ui.res.stringResource
 import org.staacks.alpharemote.R
 import org.staacks.alpharemote.ui.components.*
+import org.staacks.alpharemote.ui.appearance.AppSkin
+import org.staacks.alpharemote.ui.selfie.LocalSelfieSkin
+import org.staacks.alpharemote.ui.selfie.Kawaii
+import androidx.compose.ui.graphics.Color
 import org.staacks.alpharemote.ui.settings.SettingsViewModel.SettingsUICameraState
 import org.staacks.alpharemote.ui.settings.SettingsViewModel.SettingsUIAction
 import org.staacks.alpharemote.ui.settings.SettingsViewModel.SettingsUIState
@@ -15,11 +23,22 @@ import org.staacks.alpharemote.ui.settings.SettingsViewModel.SettingsUIState
 /** Rendering only: pairing, permission launchers and system checks stay in SettingsFragment. */
 @Composable
 fun ConnectionScreen(state: SettingsUIState, onAction: (SettingsUIAction) -> Unit) {
+    val kawaii = LocalSelfieSkin.current == AppSkin.KAWAII
     SelfiePage("connection_screen") {
         SelfiePageTitle(stringResource(R.string.selfie_connection_title), stringResource(R.string.ui_connection_subtitle),
             eyebrow = stringResource(R.string.finder_eyebrow_connection))
         SelfieSection {
-            Text(stringResource(if (state.cameraState == SettingsUICameraState.CONNECTED) R.string.selfie_connected else R.string.selfie_offline),
+            if (kawaii) {
+                Row(Modifier.fillMaxWidth(), verticalAlignment = Alignment.CenterVertically,
+                    horizontalArrangement = Arrangement.spacedBy(16.dp)) {
+                    KawaiiCamera()
+                    val ready = state.cameraState == SettingsUICameraState.CONNECTED
+                    KawaiiLabel(stringResource(if (ready)
+                        R.string.kawaii_connection_ready else R.string.kawaii_connection_waiting),
+                        if (ready) Kawaii.Teal else Kawaii.Yellow, if (ready) Color.White else Kawaii.Plum,
+                        tilt = 2f, modifier = Modifier.weight(1f))
+                }
+            } else Text(stringResource(if (state.cameraState == SettingsUICameraState.CONNECTED) R.string.selfie_connected else R.string.selfie_offline),
                 style = MaterialTheme.typography.labelLarge, color = MaterialTheme.colorScheme.primary)
             state.cameraName?.let { Text(it, style = MaterialTheme.typography.headlineSmall) }
             val status = when (state.cameraState) {
@@ -39,7 +58,7 @@ fun ConnectionScreen(state: SettingsUIState, onAction: (SettingsUIAction) -> Uni
                 SelfiePrimaryButton(stringResource(R.string.settings_camera_add), { onAction(SettingsUIAction.PAIR) },
                     Modifier.testTag("pair_camera"), enabled = state.bluetoothEnabled)
             } else {
-                OutlinedButton({ onAction(SettingsUIAction.UNPAIR) }, Modifier.fillMaxWidth().testTag("unpair_camera")) {
+                SelfieOutlinedButton({ onAction(SettingsUIAction.UNPAIR) }, Modifier.fillMaxWidth().testTag("unpair_camera")) {
                     Text(stringResource(R.string.settings_camera_remove))
                 }
             }

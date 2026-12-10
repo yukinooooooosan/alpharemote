@@ -167,6 +167,7 @@ class AlphaRemoteService : CompanionDeviceService() {
                 selfieAudio?.play(sound)
             }
             override fun publish(state: SelfieState) {
+                if (state.disconnected) selfieVoice?.stop()
                 _selfieShowState.value = selfieShow.onState(state)
                 _selfieState.value = state
                 notificationUI?.onSelfieStateUpdate(state)
@@ -285,6 +286,7 @@ class AlphaRemoteService : CompanionDeviceService() {
     @Synchronized
     private fun onDisconnect() {
         Log.d(MainActivity.TAG, "onDisconnect")
+        selfieVoice?.stop()
         selfieController.disconnected()
         _serviceState.value = ServiceStateGone()
         cancelPendingActionSteps()
@@ -300,6 +302,7 @@ class AlphaRemoteService : CompanionDeviceService() {
                 val options = intent.getSerializableExtra(SELFIE_SETTINGS) as? SelfieSettings
                 if (options != null && !selfieController.state.running && cameraBLE?.cameraState?.value is CameraStateReady) {
                     cancelPendingActionSteps()
+                    selfieVoice?.stop()
                     // Mark cached focus before half-press; only subsequent reports can trigger capture.
                     lastFocusReport = (cameraBLE?.cameraState?.value as? CameraStateReady)?.focus
                     selfieShow.prepare(options)

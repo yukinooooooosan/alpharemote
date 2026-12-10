@@ -17,13 +17,8 @@ fun AboutScreen(versionName: String, versionCode: Int, onLicense: () -> Unit, on
     SelfiePage("about_screen") {
         SelfiePageTitle(stringResource(R.string.ui_preferences_title), eyebrow = stringResource(R.string.finder_eyebrow_settings))
         SelfieSection(stringResource(R.string.ui_appearance)) {
-            SelfieSegmentedControl(stringResource(R.string.ui_skin), listOf(
-                AppSkin.SIMPLE.ordinal to stringResource(R.string.ui_skin_simple),
-                AppSkin.KAWAII.ordinal to stringResource(R.string.ui_skin_kawaii)),
-                selected = skin.ordinal, enabled = skinLoaded, tag = "skin") { value ->
-                onSkinChange(AppSkin.entries[value])
-            }
-            SelfieNote(stringResource(R.string.ui_skin_hint))
+            AppearanceChoices(skin, skinLoaded, onSkinChange)
+            SelfieNote(stringResource(R.string.ui_skin_global_hint))
         }
         SelfieSection {
             Text(stringResource(R.string.app_name), style = MaterialTheme.typography.headlineSmall)
@@ -35,7 +30,7 @@ fun AboutScreen(versionName: String, versionCode: Int, onLicense: () -> Unit, on
         }
         SelfieSection(stringResource(R.string.ui_license_section)) {
             Text(stringResource(R.string.selfie_about_license), style = MaterialTheme.typography.bodyMedium)
-            OutlinedButton(onLicense, Modifier.fillMaxWidth().testTag("license_button")) {
+            SelfieOutlinedButton(onLicense, Modifier.fillMaxWidth().testTag("license_button")) {
                 Text(stringResource(R.string.selfie_about_license_button))
             }
             val fork = stringResource(R.string.selfie_source_url)

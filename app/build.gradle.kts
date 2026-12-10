@@ -15,8 +15,8 @@ android {
         applicationId = "cc.yukino.selfieremote"
         minSdk = 31
         targetSdk = 37
-        versionCode = 8
-        versionName = "0.1.7"
+        versionCode = 12
+        versionName = "0.1.11"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

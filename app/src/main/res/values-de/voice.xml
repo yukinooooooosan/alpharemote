@@ -1,0 +1,16 @@
+<resources>
+    <string name="voice_title">Stimmen</string>
+    <string name="voice_actor">Stimme</string>
+    <string name="voice_tap_to_play">Zum Abspielen einen Satz antippen</string>
+    <string name="voice_now_playing">Wiedergabe: %1$s</string>
+    <string name="voice_playing">Spielt</string>
+    <string name="voice_stop">Stopp</string>
+    <string name="voice_shooting">Während der Aufnahme ist die Vorschau pausiert</string>
+    <string name="voice_volume_hint">Die Weckerlautstärke des Handys regelt die Lautstärke</string>
+    <string name="voice_category_pose">Posen</string>
+    <string name="voice_category_praise">Komplimente</string>
+    <string name="voice_category_flow">Aufnahmehinweise</string>
+    <string name="voice_category_result">Auslösungen</string>
+    <string name="voice_category_effect">Klangeffekte</string>
+    <string name="voice_shutter">Auslösergeräusch</string>
+</resources>

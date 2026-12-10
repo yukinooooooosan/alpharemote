@@ -27,6 +27,9 @@ class AppFlowTest {
     @get:Rule val compose = createAndroidComposeRule<MainActivity>()
 
     @Test fun tabTapsRestoreManualExpansionAndSelectedTabAfterRecreation() {
+        // Other flows exercise persisted kawaii; this FAQ belongs to Simple.
+        compose.onNodeWithTag("nav_${R.id.navigation_about}").performClick()
+        compose.onNodeWithTag("skin_0").performScrollTo().performClick()
         compose.onNodeWithTag("nav_${R.id.navigation_manual}").performClick().assertIsSelected()
         compose.onNodeWithTag("faq_single").performScrollTo().performClick()
         compose.onNodeWithTag("faq_single_body").assertExists()
@@ -47,12 +50,24 @@ class AppFlowTest {
     @Test fun aboutLicenseButtonOpensExactBundledGplOffline() {
         compose.onNodeWithTag("nav_${R.id.navigation_about}").performClick()
         compose.onNodeWithTag("license_button").performScrollTo().performClick()
-        compose.runOnIdle {
-            val dialog = ShadowDialog.getLatestDialog()
-            val expected = compose.activity.assets.open("GPL-3.0.txt").bufferedReader().use { it.readText() }
-            assertEquals(expected, dialog.findViewById<TextView>(R.id.license_text).text.toString())
-            dialog.dismiss()
-        }
+        val expected = compose.activity.assets.open("GPL-3.0.txt").bufferedReader().use { it.readText() }
+        compose.onNodeWithText(expected).assertExists()
+        compose.onNodeWithTag("themed_dialog_close").performClick()
+        compose.onNodeWithTag("themed_dialog_body").assertDoesNotExist()
+    }
+
+    @Test fun kawaiiHelpKeepsItsContentAfterActivityRecreation() {
+        compose.onNodeWithTag("nav_${R.id.navigation_about}").performClick()
+        compose.onNodeWithTag("skin_1").performScrollTo().performClick()
+        compose.onNodeWithTag("nav_${R.id.navigation_settings}").performClick()
+        compose.onNodeWithTag("connection_help").performScrollTo().performClick()
+        val text = compose.activity.getString(R.string.help_settings_connection_troubleshooting_text)
+        compose.onNodeWithText(text).assertExists()
+        compose.activityRule.scenario.recreate()
+        compose.onNodeWithText(text).assertExists()
+        compose.onNodeWithTag("help_faq").performScrollTo().assertIsDisplayed()
+        compose.onNodeWithTag("themed_dialog_close").performClick()
+        compose.onNodeWithTag("connection_screen").assertExists()
     }
 
     @Test fun pairingButtonStillUsesExistingCameraPreparationAndCancel() {
@@ -60,11 +75,16 @@ class AppFlowTest {
             shadowOf(RuntimeEnvironment.getApplication()).grantPermissions(Manifest.permission.BLUETOOTH_CONNECT)
             shadowOf(BluetoothAdapter.getDefaultAdapter()).setState(BluetoothAdapter.STATE_ON)
         }
+        compose.onNodeWithTag("nav_${R.id.navigation_about}").performClick()
+        compose.onNodeWithTag("skin_1").performScrollTo().performClick()
         compose.onNodeWithTag("nav_${R.id.navigation_settings}").performClick()
         compose.onNodeWithTag("pair_camera").performScrollTo().assertIsEnabled().performClick()
         compose.runOnIdle {
             val dialog = ShadowAlertDialog.getLatestAlertDialog()
             assertNotNull(dialog)
+            val floating = android.util.TypedValue()
+            assertTrue(dialog.context.theme.resolveAttribute(android.R.attr.windowIsFloating, floating, true))
+            assertTrue(floating.data != 0)
             assertEquals(compose.activity.getString(R.string.settings_camera_add_info),
                 dialog.findViewById<TextView>(android.R.id.message).text.toString())
             dialog.getButton(DialogInterface.BUTTON_NEGATIVE).performClick()

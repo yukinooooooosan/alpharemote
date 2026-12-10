@@ -1,0 +1,1216 @@
+{
+  "created_at": "2026-11-01T06:16:53.885492+00:00",
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Zephyr",
+  "clips": [
+    {
+      "source_seconds": 1.3975,
+      "seconds": 1.263,
+      "tempo": 1.1048,
+      "measured_input_lufs": "-16.62",
+      "sha256": "d0ace33062d6ec5261f41b44fbad0a7e595201ddfee3f17194589a47ebd8a638",
+      "bytes": 12328,
+      "id": "kw_af_fail",
+      "text": "あれれ？つぎいこ！",
+      "source_wav": "kw_af_fail-trimmed.wav",
+      "max_seconds": 1.3
+    },
+    {
+      "source_seconds": 1.1907,
+      "seconds": 0.9753,
+      "tempo": 1.2339,
+      "measured_input_lufs": "-15.11",
+      "sha256": "98271087381d5f1d752e41e22119dd119816a0d95c14f12be1a5fa28968a4321",
+      "bytes": 10309,
+      "id": "kw_cheese",
+      "text": "はいチーズ！",
+      "source_wav": "kw_cheese-trimmed.wav",
+      "max_seconds": 1.0
+    },
+    {
+      "source_seconds": 0.4614,
+      "seconds": 0.4614,
+      "tempo": 1.0,
+      "measured_input_lufs": "-18.31",
+      "sha256": "a992a0c5f5cd91722a53a77d653e61538b901a4ad50e5d10d98cf693c3e3bbb6",
+      "bytes": 4871,
+      "id": "kw_count_1",
+      "text": "いち！",
+      "source_wav": "kw_count_1-trimmed.wav",
+      "max_seconds": 0.7
+    },
+    {
+      "source_seconds": 0.3393,
+      "seconds": 0.3335,
+      "tempo": 1.0,
+      "measured_input_lufs": "-19.59",
+      "sha256": "386030a5dfc440ab5134c1131a37ea4963de477d510baafd138f4f1243b48ed7",
+      "bytes": 3914,
+      "id": "kw_count_2",
+      "text": "に！",
+      "source_wav": "kw_count_2-trimmed.wav",
+      "max_seconds": 0.7
+    },
+    {
+      "source_seconds": 0.5381,
+      "seconds": 0.5381,
+      "tempo": 1.0,
+      "measured_input_lufs": "-18.90",
+      "sha256": "c9be6d7d30cf330813b48074e4949bac9fc2791e1fb74c39eb6dfa51af1e0a09",
+      "bytes": 5572,
+      "id": "kw_count_3",
+      "text": "さん！",
+      "source_wav": "kw_count_3-trimmed.wav",
+      "max_seconds": 0.7
+    },
+    {
+      "source_seconds": 0.9086,
+      "seconds": 0.9002,
+      "tempo": 1.0,
+      "measured_input_lufs": "-16.14",
+      "sha256": "313a2dd1ebe6d1ca4c1d4ba7c3e10a0dae81e8f7b4162a3fa1b33e145c6ca526",
+      "bytes": 10282,
+      "id": "kw_done",
+      "text": "おつかれさま！",
+      "source_wav": "kw_done-trimmed.wav",
+      "max_seconds": 1.2
+    },
+    {
+      "source_seconds": 1.966,
+      "seconds": 1.9629,
+      "tempo": 1.0,
+      "measured_input_lufs": "-14.41",
+      "sha256": "26cc45bc25bf7a0dd1cf9b14413d345467dca8bef42404793ad31969b1e35185",
+      "bytes": 21058,
+      "id": "kw_intro",
+      "text": "撮影スタート！位置についてね！",
+      "source_wav": "kw_intro-trimmed.wav",
+      "max_seconds": 2.5
+    },
+    {
+      "source_seconds": 1.0504,
+      "seconds": 0.8629,
+      "tempo": 1.2143,
+      "measured_input_lufs": "-16.40",
+      "sha256": "835e57effde02adcc5f2571bc22b9bf991cc75351cc99e694659cca8de093b77",
+      "bytes": 9320,
+      "id": "kw_last",
+      "text": "ラスト1枚！",
+      "source_wav": "kw_last-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.7982,
+      "seconds": 0.7937,
+      "tempo": 1.0,
+      "measured_input_lufs": "-23.49",
+      "sha256": "e9346180e0128faa4b19f2bd36c2a6e36dc5c0ba77c72f7cd5ae6e3975d43e9c",
+      "bytes": 7611,
+      "id": "kw_pose_01",
+      "text": "ピース！",
+      "source_wav": "kw_pose_01-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.072,
+      "seconds": 0.8589,
+      "tempo": 1.2393,
+      "measured_input_lufs": "-18.68",
+      "sha256": "6f072617fb8712b6d27e49e545e22d0a03b59e10147f324b0cd4d720d55a6548",
+      "bytes": 9161,
+      "id": "kw_pose_02",
+      "text": "ダブルピース！",
+      "source_wav": "kw_pose_02-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.1648,
+      "seconds": 0.8619,
+      "tempo": 1.3466,
+      "measured_input_lufs": "-17.26",
+      "sha256": "df526c73b758854d22b9ea5a34b453a2bb1eba6957715acc39dfeb674de8179d",
+      "bytes": 8886,
+      "id": "kw_pose_03",
+      "text": "ハートつくって！",
+      "source_wav": "kw_pose_03-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8395,
+      "seconds": 0.829,
+      "tempo": 1.0,
+      "measured_input_lufs": "-15.48",
+      "sha256": "5859cdae9fc23914d386db543baca4f2c31446bdc8d2abbb8b830d0cd19dc3b7",
+      "bytes": 8580,
+      "id": "kw_pose_04",
+      "text": "ゆびハート！",
+      "source_wav": "kw_pose_04-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0307,
+      "seconds": 0.8541,
+      "tempo": 1.1915,
+      "measured_input_lufs": "-11.22",
+      "sha256": "9239d528d7f41abfe409ea1f3175da26600b17782cae95e27aae218a8dbb1597",
+      "bytes": 9366,
+      "id": "kw_pose_05",
+      "text": "りょうてでハート！",
+      "source_wav": "kw_pose_05-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8591,
+      "seconds": 0.8565,
+      "tempo": 1.0,
+      "measured_input_lufs": "-15.25",
+      "sha256": "c7fa6fa16e52e7dde6076e406ec8b19eafad09301bcb598b6cb5c2bdbb7707db",
+      "bytes": 9384,
+      "id": "kw_pose_06",
+      "text": "うわめづかい！",
+      "source_wav": "kw_pose_06-retry-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.6109,
+      "seconds": 0.5995,
+      "tempo": 1.0,
+      "measured_input_lufs": "-16.56",
+      "sha256": "d37cff3c3583a51de729dba86d0c2ac582f8fed22bd7da211e3cd5fc281ad115",
+      "bytes": 6907,
+      "id": "kw_pose_07",
+      "text": "ほっぺに手！",
+      "source_wav": "kw_pose_07-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.9227,
+      "seconds": 0.8523,
+      "tempo": 1.0667,
+      "measured_input_lufs": "-15.89",
+      "sha256": "c79104cde0c417e5d9c93e6d6ac6ed13bbb88a96201b159e9f29fd9e478f2211",
+      "bytes": 8726,
+      "id": "kw_pose_08",
+      "text": "ほおづえ！",
+      "source_wav": "kw_pose_08-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0176,
+      "seconds": 0.8776,
+      "tempo": 1.1764,
+      "measured_input_lufs": "-17.37",
+      "sha256": "81d0caf4d587bc5c532d31e0f6ab1a63c67fa0f3af281d304f5ccb75101e48b3",
+      "bytes": 8779,
+      "id": "kw_pose_09",
+      "text": "よこがおいこ！",
+      "source_wav": "kw_pose_09-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0978,
+      "seconds": 0.8676,
+      "tempo": 1.2691,
+      "measured_input_lufs": "-17.47",
+      "sha256": "50bde98d5c989fa6d739ec9e006e4762f49238d5920436980ff1f820f192b444",
+      "bytes": 8252,
+      "id": "kw_pose_10",
+      "text": "ふりかえって！",
+      "source_wav": "kw_pose_10-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8366,
+      "seconds": 0.8272,
+      "tempo": 1.0,
+      "measured_input_lufs": "-15.53",
+      "sha256": "ca698a61dc866119eb99843f34c3f865a3c396b759dacbb67e7585d29bc08a48",
+      "bytes": 8901,
+      "id": "kw_pose_11",
+      "text": "ねこポーズ！",
+      "source_wav": "kw_pose_11-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8002,
+      "seconds": 0.7967,
+      "tempo": 1.0,
+      "measured_input_lufs": "-17.82",
+      "sha256": "967cd26a27489c2bb580cb6a127c02b31d92dd9337742aec56949db54afa3825",
+      "bytes": 8197,
+      "id": "kw_pose_12",
+      "text": "うさみみ！",
+      "source_wav": "kw_pose_12-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.648,
+      "seconds": 0.6419,
+      "tempo": 1.0,
+      "measured_input_lufs": "-17.85",
+      "sha256": "ff3db410b79ce06e1c9cc5e9720b70ae950ab87446dedc6a3df1ef2074b913bb",
+      "bytes": 6563,
+      "id": "kw_pose_13",
+      "text": "ジャンプ！",
+      "source_wav": "kw_pose_13-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0944,
+      "seconds": 0.872,
+      "tempo": 1.2652,
+      "measured_input_lufs": "-19.09",
+      "sha256": "f60e6f3d222967f966d2be1607b25f078d9912371b6590c3809e8e4d16c88bc2",
+      "bytes": 8928,
+      "id": "kw_pose_14",
+      "text": "へんがおチャンス！",
+      "source_wav": "kw_pose_14-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8828,
+      "seconds": 0.8685,
+      "tempo": 1.0206,
+      "measured_input_lufs": "-16.84",
+      "sha256": "8ef1ca968fedd6540a4598b808de5e2424cbfeb17dd786171f35831348f47eff",
+      "bytes": 9040,
+      "id": "kw_pose_15",
+      "text": "キメがおで！",
+      "source_wav": "kw_pose_15-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.6413,
+      "seconds": 0.6371,
+      "tempo": 1.0,
+      "measured_input_lufs": "-17.95",
+      "sha256": "53080011a423a1a556dd383815ee950147f6d93ab8f8f54d9a0e3a4061d2de59",
+      "bytes": 6510,
+      "id": "kw_pose_16",
+      "text": "ウインク！",
+      "source_wav": "kw_pose_16-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.9202,
+      "seconds": 0.8629,
+      "tempo": 1.0638,
+      "measured_input_lufs": "-17.33",
+      "sha256": "5635addc6f5108509f1ac598e09a44cbdfe75e736d38881e9b139374c4bb9b21",
+      "bytes": 8804,
+      "id": "kw_pose_17",
+      "text": "なげキッス！",
+      "source_wav": "kw_pose_17-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.9758,
+      "seconds": 0.8571,
+      "tempo": 1.1281,
+      "measured_input_lufs": "-16.42",
+      "sha256": "23e18ae6171765117edb5fdd4336bf3e19153a293e4b95b29b033a6a0f2bab19",
+      "bytes": 9026,
+      "id": "kw_pose_18",
+      "text": "かんがえるひと！",
+      "source_wav": "kw_pose_18-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.955,
+      "seconds": 0.855,
+      "tempo": 1.104,
+      "measured_input_lufs": "-13.44",
+      "sha256": "1257d95a899965071918750f5d7a662e20318fbf8ae07095367be0475048555c",
+      "bytes": 9246,
+      "id": "kw_pose_19",
+      "text": "びっくりがお！",
+      "source_wav": "kw_pose_19-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8287,
+      "seconds": 0.8247,
+      "tempo": 1.0,
+      "measured_input_lufs": "-12.96",
+      "sha256": "e5d772af185752b58ce4fbe6ade0ba298cc35c6bf61052c5488436457602f4b8",
+      "bytes": 8561,
+      "id": "kw_pose_20",
+      "text": "ぷんぷんがお！",
+      "source_wav": "kw_pose_20-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8828,
+      "seconds": 0.8586,
+      "tempo": 1.0205,
+      "measured_input_lufs": "-17.50",
+      "sha256": "fdf7147160034ca54afe662d56b04bc11ad39df99df49528ef7e0f3e6ca9b5c4",
+      "bytes": 9224,
+      "id": "kw_pose_21",
+      "text": "ねたふり！",
+      "source_wav": "kw_pose_21-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.1554,
+      "seconds": 0.867,
+      "tempo": 1.3357,
+      "measured_input_lufs": "-11.68",
+      "sha256": "ce751ab5e76be87b05a5c7b68968e3b242d432a0f1ac476d8133e8306b7e4c2b",
+      "bytes": 9195,
+      "id": "kw_pose_22",
+      "text": "そらをみあげて！",
+      "source_wav": "kw_pose_22-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.9552,
+      "seconds": 0.862,
+      "tempo": 1.1043,
+      "measured_input_lufs": "-19.29",
+      "sha256": "8b45a7161144282abca2bc64ec8dc4605a7f0989aefedb904c0427d9c76283ee",
+      "bytes": 8749,
+      "id": "kw_pose_23",
+      "text": "手をふって！",
+      "source_wav": "kw_pose_23-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.2819,
+      "seconds": 0.8617,
+      "tempo": 1.4819,
+      "measured_input_lufs": "-13.74",
+      "sha256": "7ba57fb723d0098e8a7194a1b0bfbc2d2d4f08e9f6a3d32dcd38b75e64994f3f",
+      "bytes": 8561,
+      "id": "kw_pose_24",
+      "text": "かみをふわっと！",
+      "source_wav": "kw_pose_24-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8882,
+      "seconds": 0.8624,
+      "tempo": 1.0268,
+      "measured_input_lufs": "-16.31",
+      "sha256": "71bb3d882a38e648d08b9209be6213ea164612a3da45c89da35e9e8b965b6e4f",
+      "bytes": 9006,
+      "id": "kw_pose_25",
+      "text": "手でフレーム！",
+      "source_wav": "kw_pose_25-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.1413,
+      "seconds": 0.8431,
+      "tempo": 1.3194,
+      "measured_input_lufs": "-17.61",
+      "sha256": "32b7c33c3428b28f0f021d8f7b555346ca6dafbaf7160f03d0124f9863d8e2ab",
+      "bytes": 9578,
+      "id": "kw_pose_26",
+      "text": "グーであご！",
+      "source_wav": "kw_pose_26-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.6251,
+      "seconds": 0.6002,
+      "tempo": 1.0,
+      "measured_input_lufs": "-17.05",
+      "sha256": "c03674647a34f8eb205d0ec2a20a86238a4d4b4fa0807edb263f148cd3ea41e8",
+      "bytes": 6389,
+      "id": "kw_pose_27",
+      "text": "しゃがんで！",
+      "source_wav": "kw_pose_27-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0694,
+      "seconds": 0.854,
+      "tempo": 1.2363,
+      "measured_input_lufs": "-16.06",
+      "sha256": "ce355157dfcd7f3070a08bfdee1b0fabd5c0c39fbea69c5fb770514076f1bb55",
+      "bytes": 10002,
+      "id": "kw_pose_28",
+      "text": "せのびして！",
+      "source_wav": "kw_pose_28-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.277,
+      "seconds": 0.8593,
+      "tempo": 1.4763,
+      "measured_input_lufs": "-15.10",
+      "sha256": "ae13ff4a2a9d7b88c7c77d915e56e37f93ffab10b4fe89665bbedbae44a4916b",
+      "bytes": 8225,
+      "id": "kw_pose_29",
+      "text": "くるっとまわって！",
+      "source_wav": "kw_pose_29-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0178,
+      "seconds": 0.8703,
+      "tempo": 1.1766,
+      "measured_input_lufs": "-17.34",
+      "sha256": "7fa50d9ca88bb9a04965179511514b0e7e91294f8b1c31901c0c4032b9a966f3",
+      "bytes": 9248,
+      "id": "kw_pose_30",
+      "text": "おすましがお！",
+      "source_wav": "kw_pose_30-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8082,
+      "seconds": 0.8019,
+      "tempo": 1.0,
+      "measured_input_lufs": "-17.20",
+      "sha256": "294b3802b5f1871a313762a7cdfb430ec019de8c529027c2587a89cd211d87a4",
+      "bytes": 8290,
+      "id": "kw_pose_31",
+      "text": "おおわらい！",
+      "source_wav": "kw_pose_31-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.1183,
+      "seconds": 0.8612,
+      "tempo": 1.2929,
+      "measured_input_lufs": "-20.50",
+      "sha256": "c4b212cd0bc3b456cc7fd443cd130c1d2e8bf32cb5d5d7a6e99da4cdef362a88",
+      "bytes": 9057,
+      "id": "kw_pose_32",
+      "text": "ガッツポーズ！",
+      "source_wav": "kw_pose_32-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.2325,
+      "seconds": 0.8587,
+      "tempo": 1.4249,
+      "measured_input_lufs": "-12.88",
+      "sha256": "c997960dd90f244b1f108d9fa72a2591de10caaaadb739bbcf9ffb9017cab9f1",
+      "bytes": 9560,
+      "id": "kw_pose_lead_first",
+      "text": "さいしょのポーズ！",
+      "source_wav": "kw_pose_lead_first-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.944,
+      "seconds": 0.8697,
+      "tempo": 1.0913,
+      "measured_input_lufs": "-13.72",
+      "sha256": "7c9f19b2174eb092f1380874704bbc6d145e10ef9e1b09ca1e6541a5906c70ef",
+      "bytes": 8482,
+      "id": "kw_praise_01",
+      "text": "かわいいっ！",
+      "source_wav": "kw_praise_01-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.9073,
+      "seconds": 0.8597,
+      "tempo": 1.0488,
+      "measured_input_lufs": "-13.51",
+      "sha256": "241554ca83cad7265b67e8383ee5c6ed209d8843aaaada8754102509072211d5",
+      "bytes": 8425,
+      "id": "kw_praise_02",
+      "text": "てんさい！",
+      "source_wav": "kw_praise_02-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8073,
+      "seconds": 0.8037,
+      "tempo": 1.0,
+      "measured_input_lufs": "-15.82",
+      "sha256": "9aeeaf71587876267c70bce7cb3c743f1a55f154b19d81aa58bff62c730055a1",
+      "bytes": 8428,
+      "id": "kw_praise_03",
+      "text": "さいこう！",
+      "source_wav": "kw_praise_03-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.3028,
+      "seconds": 0.8654,
+      "tempo": 1.5061,
+      "measured_input_lufs": "-11.79",
+      "sha256": "6d16c25c25da8f3a2a4328c373214d7bda4f80a609892f6bdcc51c8c373dd7b8",
+      "bytes": 9500,
+      "id": "kw_praise_04",
+      "text": "もれてる！",
+      "source_wav": "kw_praise_04-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0063,
+      "seconds": 0.8595,
+      "tempo": 1.1633,
+      "measured_input_lufs": "-17.65",
+      "sha256": "9563e879decb823f56f1db3a48b1f9b55c42d769d6c428a117347abc51c66b99",
+      "bytes": 8932,
+      "id": "kw_praise_05",
+      "text": "いいね！",
+      "source_wav": "kw_praise_05-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.6392,
+      "seconds": 0.6377,
+      "tempo": 1.0,
+      "measured_input_lufs": "-15.30",
+      "sha256": "b9cbd832a40cf4c6a28274c625e9cd04a544e942d0d2003aa4a92899b0fbfe2e",
+      "bytes": 6519,
+      "id": "kw_praise_06",
+      "text": "ゆうしょう！",
+      "source_wav": "kw_praise_06-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.9494,
+      "seconds": 0.8797,
+      "tempo": 1.0975,
+      "measured_input_lufs": "-14.80",
+      "sha256": "08b67f142311831970270c91c920470fad2d19255566f364ba8e9c2e32178f9f",
+      "bytes": 7680,
+      "id": "kw_praise_07",
+      "text": "ばえ！",
+      "source_wav": "kw_praise_07-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.6598,
+      "seconds": 0.6533,
+      "tempo": 1.0,
+      "measured_input_lufs": "-17.49",
+      "sha256": "93619cf3ba81f86fc1d0d4ec73fd89b1184ee5d76c2a3003cdebe0038ea9d506",
+      "bytes": 7060,
+      "id": "kw_praise_08",
+      "text": "すき！",
+      "source_wav": "kw_praise_08-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0619,
+      "seconds": 0.8713,
+      "tempo": 1.2276,
+      "measured_input_lufs": "-17.28",
+      "sha256": "1b4155ddfa5ec771f9d9d33dcf0bef13993b01cc2c11bde63096210a4d42fc05",
+      "bytes": 9534,
+      "id": "kw_praise_09",
+      "text": "きせきのいちまい！",
+      "source_wav": "kw_praise_09-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8764,
+      "seconds": 0.8549,
+      "tempo": 1.0132,
+      "measured_input_lufs": "-17.68",
+      "sha256": "0cb4516afe7a15e7947d6486d9880d75311605dbf6ebc5666bc2680eb9862156",
+      "bytes": 9497,
+      "id": "kw_praise_10",
+      "text": "アイドルかな？",
+      "source_wav": "kw_praise_10-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.2575,
+      "seconds": 0.8691,
+      "tempo": 1.4537,
+      "measured_input_lufs": "-12.36",
+      "sha256": "d1a13b90513d663e8e76d8abe0ecb50a75619d7215119a98053c48f1f772ab87",
+      "bytes": 8322,
+      "id": "kw_praise_11",
+      "text": "モデルさん？",
+      "source_wav": "kw_praise_11-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8491,
+      "seconds": 0.8472,
+      "tempo": 1.0,
+      "measured_input_lufs": "-16.08",
+      "sha256": "5ab389aab99a8c0f36480749a809c04c1d7eed0978853adea53f8e5b5803f36b",
+      "bytes": 8520,
+      "id": "kw_praise_12",
+      "text": "ひゃくてん！",
+      "source_wav": "kw_praise_12-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.2135,
+      "seconds": 0.8542,
+      "tempo": 1.4029,
+      "measured_input_lufs": "-14.55",
+      "sha256": "ed4521b28f50ed2fb69ab62c9fd4f68f258283b0544ee29f0b7b7c589bdb68d0",
+      "bytes": 9053,
+      "id": "kw_praise_13",
+      "text": "せかいいち！",
+      "source_wav": "kw_praise_13-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.2336,
+      "seconds": 0.8648,
+      "tempo": 1.4261,
+      "measured_input_lufs": "-15.65",
+      "sha256": "68eeb020f87fe0871f7657eff72d874120bbd67955f0e72f10ff8828a2eacf54",
+      "bytes": 8312,
+      "id": "kw_praise_14",
+      "text": "とうとい！",
+      "source_wav": "kw_praise_14-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.4273,
+      "seconds": 0.4273,
+      "tempo": 1.0,
+      "measured_input_lufs": "-25.85",
+      "sha256": "241e4b8efa6912b4169d0cf970cfe387d0bcbc388621d4a32a9dc3bee019ad37",
+      "bytes": 4507,
+      "id": "kw_praise_15",
+      "text": "きゅん！",
+      "source_wav": "kw_praise_15-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.014,
+      "seconds": 0.8748,
+      "tempo": 1.1722,
+      "measured_input_lufs": "-12.89",
+      "sha256": "450b0be20d5868c217ed0b5fd4a449895f0eb9df6d3e87634090300847e576b7",
+      "bytes": 9790,
+      "id": "kw_praise_16",
+      "text": "ナイスポーズ！",
+      "source_wav": "kw_praise_16-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.9671,
+      "seconds": 0.8676,
+      "tempo": 1.1181,
+      "measured_input_lufs": "-17.61",
+      "sha256": "969a5c49d0ef109ff1eca5ab6a7d33a15961680b0734182183017ca2e7d81053",
+      "bytes": 8482,
+      "id": "kw_praise_17",
+      "text": "かみってる！",
+      "source_wav": "kw_praise_17-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 0.8555,
+      "seconds": 0.8443,
+      "tempo": 1.0,
+      "measured_input_lufs": "-19.02",
+      "sha256": "14324657220630311876b78817d5d34e1a3e28fa7673a570ea46698cf432a070",
+      "bytes": 8919,
+      "id": "kw_praise_18",
+      "text": "かんぺき！",
+      "source_wav": "kw_praise_18-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.3008,
+      "seconds": 0.8751,
+      "tempo": 1.5038,
+      "measured_input_lufs": "-13.39",
+      "sha256": "54cd32af0df4018e9c42f02d819fc3a8c05a815e2d1d7ed636a335ddc7e3735c",
+      "bytes": 9274,
+      "id": "kw_praise_19",
+      "text": "ひょうしいけるよ！",
+      "source_wav": "kw_praise_19-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 1.0283,
+      "seconds": 0.8675,
+      "tempo": 1.1888,
+      "measured_input_lufs": "-14.53",
+      "sha256": "119218e976e9c48703c751f98fc0116ab28c1cf9a8645c1a40a5189a3fc58380",
+      "bytes": 10086,
+      "id": "kw_praise_20",
+      "text": "もういちまいいこ！",
+      "source_wav": "kw_praise_20-trimmed.wav",
+      "max_seconds": 0.9
+    },
+    {
+      "source_seconds": 3.808,
+      "seconds": 3.7844,
+      "tempo": 1.0,
+      "measured_input_lufs": "-17.03",
+      "sha256": "db58e7e47e6d421ab82d70f0b50b2e74340fadf770dc4cd5d557dd0e05f6b111",
+      "bytes": 37763,
+      "id": "kw_shots_0",
+      "text": "あれれ1回もパシャッとできなかった。カメラを確認してね。",
+      "source_wav": "kw_shots_0-trimmed.wav",
+      "max_seconds": 5.0
+    },
+    {
+      "source_seconds": 1.8271,
+      "seconds": 1.8184,
+      "tempo": 1.0,
+      "measured_input_lufs": "-13.74",
+      "sha256": "12dcbb79526fa183c2892300773d07b50560a17d8a9965237a92a2e48d6fe11a",
+      "bytes": 17588,
+      "id": "kw_shots_1",
+      "text": "1回パシャッとできたよ！",
+      "source_wav": "kw_shots_1-trimmed.wav",
+      "max_seconds": 5.0
+    },
+    {
+      "source_seconds": 1.5387,
+      "seconds": 1.5317,
+      "tempo": 1.0,
+      "measured_input_lufs": "-17.73",
+      "sha256": "3112ef4c04b21d57be49c0823a8fd196dd5ef7badf96c5a97fc9a1d9dbc15187",
+      "bytes": 15842,
+      "id": "kw_shots_2",
+      "text": "2回パシャッとできたよ！",
+      "source_wav": "kw_shots_2-trimmed.wav",
+      "max_seconds": 5.0
+    },
+    {
+      "source_seconds": 1.7485,
+      "seconds": 1.7416,
+      "tempo": 1.0,
+      "measured_input_lufs": "-18.56",
+      "sha256": "af7ea2fb91eadea44d9fa3a6beffcf140ccfd72490e0c906ddf1bfa64cf56c5e",
+      "bytes": 18121,
+      "id": "kw_shots_3",
+      "text": "3回パシャッとできたよ！",
+      "source_wav": "kw_shots_3-trimmed.wav",
+      "max_seconds": 5.0
+    },
+    {
+      "source_seconds": 1.8522,
+      "seconds": 1.8501,
+      "tempo": 1.0,
+      "measured_input_lufs": "-16.04",
+      "sha256": "c51d3efeb120f6a2cae5ac4664c91f8ef05498466e61d42f41f992a6ab2f57fd",
+      "bytes": 18976,
+      "id": "kw_shots_4",
+      "text": "4回パシャッとできたよ！",
+      "source_wav": "kw_shots_4-trimmed.wav",
+      "max_seconds": 5.0
+    },
+    {
+      "source_seconds": 2.3032,
+      "seconds": 2.2949,
+      "tempo": 1.0,
+      "measured_input_lufs": "-16.55",
+      "sha256": "909f6542bdc0cd4dab3f7ee429267a24f1d84281d48a6913a0b069d2dc057c97",
+      "bytes": 24053,
+      "id": "kw_shots_5",
+      "text": "5回ぜんぶパシャッとできたよ！",
+      "source_wav": "kw_shots_5-trimmed.wav",
+      "max_seconds": 5.0
+    },
+    {
+      "source_seconds": 0.085,
+      "seconds": 0.0808,
+      "tempo": 1.0,
+      "measured_input_lufs": "-31.45",
+      "sha256": "d21fd3c16ba99d579183f46b58b4c4b76dd1a51cc8af619fa949f68897c92aeb",
+      "bytes": 1443,
+      "id": "kw_shutter",
+      "text": null,
+      "max_seconds": 0.09,
+      "source": "original mathematical synthesis"
+    },
+    {
+      "source_seconds": 1.7475,
+      "seconds": 1.7448,
+      "tempo": 1.0,
+      "measured_input_lufs": "-15.52",
+      "sha256": "dcf66c093963a9ef1a3c0c9d5042c74ebfe32101fd3e6e70c98d37651cdd9aba",
+      "bytes": 16940,
+      "id": "kw_stop",
+      "text": "ストップ！また撮ろうね！",
+      "source_wav": "kw_stop-trimmed.wav",
+      "max_seconds": 2.0
+    }
+  ],
+  "failures": [],
+  "complete": true,
+  "speech_completed": 68,
+  "speech_total": 68,
+  "shutter_completed": true,
+  "missing_speech": [],
+  "audio_validation": {
+    "checked_at": "2026-11-01T06:17:02.448753+00:00",
+    "checks": [
+      "69 cue IDs",
+      "SHA-256",
+      "OGG/Opus mono 48 kHz",
+      "duration limits",
+      "full decode",
+      "non-silent",
+      "no PCM clipping"
+    ],
+    "clips": [
+      {
+        "id": "kw_intro",
+        "seconds": 1.9694,
+        "peak_pcm16": 23188
+      },
+      {
+        "id": "kw_pose_lead_first",
+        "seconds": 0.8652,
+        "peak_pcm16": 22369
+      },
+      {
+        "id": "kw_count_3",
+        "seconds": 0.5446,
+        "peak_pcm16": 23252
+      },
+      {
+        "id": "kw_count_2",
+        "seconds": 0.34,
+        "peak_pcm16": 27199
+      },
+      {
+        "id": "kw_count_1",
+        "seconds": 0.4679,
+        "peak_pcm16": 27464
+      },
+      {
+        "id": "kw_cheese",
+        "seconds": 0.9818,
+        "peak_pcm16": 29000
+      },
+      {
+        "id": "kw_last",
+        "seconds": 0.8694,
+        "peak_pcm16": 26572
+      },
+      {
+        "id": "kw_af_fail",
+        "seconds": 1.2695,
+        "peak_pcm16": 25583
+      },
+      {
+        "id": "kw_done",
+        "seconds": 0.9067,
+        "peak_pcm16": 24750
+      },
+      {
+        "id": "kw_stop",
+        "seconds": 1.7513,
+        "peak_pcm16": 25602
+      },
+      {
+        "id": "kw_shots_5",
+        "seconds": 2.3014,
+        "peak_pcm16": 26818
+      },
+      {
+        "id": "kw_shots_4",
+        "seconds": 1.8566,
+        "peak_pcm16": 28187
+      },
+      {
+        "id": "kw_shots_3",
+        "seconds": 1.7481,
+        "peak_pcm16": 29805
+      },
+      {
+        "id": "kw_shots_2",
+        "seconds": 1.5382,
+        "peak_pcm16": 24876
+      },
+      {
+        "id": "kw_shots_1",
+        "seconds": 1.8249,
+        "peak_pcm16": 22959
+      },
+      {
+        "id": "kw_shots_0",
+        "seconds": 3.7909,
+        "peak_pcm16": 26668
+      },
+      {
+        "id": "kw_pose_01",
+        "seconds": 0.8003,
+        "peak_pcm16": 25426
+      },
+      {
+        "id": "kw_pose_02",
+        "seconds": 0.8654,
+        "peak_pcm16": 28986
+      },
+      {
+        "id": "kw_pose_03",
+        "seconds": 0.8684,
+        "peak_pcm16": 28637
+      },
+      {
+        "id": "kw_pose_04",
+        "seconds": 0.8355,
+        "peak_pcm16": 23420
+      },
+      {
+        "id": "kw_pose_05",
+        "seconds": 0.8606,
+        "peak_pcm16": 17991
+      },
+      {
+        "id": "kw_pose_06",
+        "seconds": 0.863,
+        "peak_pcm16": 21190
+      },
+      {
+        "id": "kw_pose_07",
+        "seconds": 0.606,
+        "peak_pcm16": 28761
+      },
+      {
+        "id": "kw_pose_08",
+        "seconds": 0.8588,
+        "peak_pcm16": 25940
+      },
+      {
+        "id": "kw_pose_09",
+        "seconds": 0.8841,
+        "peak_pcm16": 29048
+      },
+      {
+        "id": "kw_pose_10",
+        "seconds": 0.8741,
+        "peak_pcm16": 23577
+      },
+      {
+        "id": "kw_pose_11",
+        "seconds": 0.8337,
+        "peak_pcm16": 23088
+      },
+      {
+        "id": "kw_pose_12",
+        "seconds": 0.8032,
+        "peak_pcm16": 27384
+      },
+      {
+        "id": "kw_pose_13",
+        "seconds": 0.6484,
+        "peak_pcm16": 27980
+      },
+      {
+        "id": "kw_pose_14",
+        "seconds": 0.8785,
+        "peak_pcm16": 26964
+      },
+      {
+        "id": "kw_pose_15",
+        "seconds": 0.875,
+        "peak_pcm16": 24806
+      },
+      {
+        "id": "kw_pose_16",
+        "seconds": 0.6436,
+        "peak_pcm16": 28838
+      },
+      {
+        "id": "kw_pose_17",
+        "seconds": 0.8694,
+        "peak_pcm16": 28659
+      },
+      {
+        "id": "kw_pose_18",
+        "seconds": 0.8636,
+        "peak_pcm16": 30192
+      },
+      {
+        "id": "kw_pose_19",
+        "seconds": 0.8615,
+        "peak_pcm16": 21079
+      },
+      {
+        "id": "kw_pose_20",
+        "seconds": 0.8313,
+        "peak_pcm16": 20002
+      },
+      {
+        "id": "kw_pose_21",
+        "seconds": 0.8651,
+        "peak_pcm16": 28920
+      },
+      {
+        "id": "kw_pose_22",
+        "seconds": 0.8735,
+        "peak_pcm16": 17911
+      },
+      {
+        "id": "kw_pose_23",
+        "seconds": 0.8685,
+        "peak_pcm16": 25348
+      },
+      {
+        "id": "kw_pose_24",
+        "seconds": 0.8682,
+        "peak_pcm16": 24543
+      },
+      {
+        "id": "kw_pose_25",
+        "seconds": 0.8689,
+        "peak_pcm16": 21034
+      },
+      {
+        "id": "kw_pose_26",
+        "seconds": 0.8496,
+        "peak_pcm16": 28291
+      },
+      {
+        "id": "kw_pose_27",
+        "seconds": 0.6068,
+        "peak_pcm16": 21247
+      },
+      {
+        "id": "kw_pose_28",
+        "seconds": 0.8605,
+        "peak_pcm16": 27871
+      },
+      {
+        "id": "kw_pose_29",
+        "seconds": 0.8658,
+        "peak_pcm16": 25295
+      },
+      {
+        "id": "kw_pose_30",
+        "seconds": 0.8768,
+        "peak_pcm16": 27357
+      },
+      {
+        "id": "kw_pose_31",
+        "seconds": 0.8084,
+        "peak_pcm16": 22032
+      },
+      {
+        "id": "kw_pose_32",
+        "seconds": 0.8677,
+        "peak_pcm16": 28373
+      },
+      {
+        "id": "kw_praise_01",
+        "seconds": 0.8762,
+        "peak_pcm16": 20829
+      },
+      {
+        "id": "kw_praise_02",
+        "seconds": 0.8662,
+        "peak_pcm16": 21417
+      },
+      {
+        "id": "kw_praise_03",
+        "seconds": 0.8102,
+        "peak_pcm16": 26687
+      },
+      {
+        "id": "kw_praise_04",
+        "seconds": 0.8719,
+        "peak_pcm16": 17744
+      },
+      {
+        "id": "kw_praise_05",
+        "seconds": 0.866,
+        "peak_pcm16": 28523
+      },
+      {
+        "id": "kw_praise_06",
+        "seconds": 0.6442,
+        "peak_pcm16": 26333
+      },
+      {
+        "id": "kw_praise_07",
+        "seconds": 0.8862,
+        "peak_pcm16": 29263
+      },
+      {
+        "id": "kw_praise_08",
+        "seconds": 0.6598,
+        "peak_pcm16": 28092
+      },
+      {
+        "id": "kw_praise_09",
+        "seconds": 0.8778,
+        "peak_pcm16": 28213
+      },
+      {
+        "id": "kw_praise_10",
+        "seconds": 0.8614,
+        "peak_pcm16": 28049
+      },
+      {
+        "id": "kw_praise_11",
+        "seconds": 0.8756,
+        "peak_pcm16": 19540
+      },
+      {
+        "id": "kw_praise_12",
+        "seconds": 0.8537,
+        "peak_pcm16": 29376
+      },
+      {
+        "id": "kw_praise_13",
+        "seconds": 0.8607,
+        "peak_pcm16": 29480
+      },
+      {
+        "id": "kw_praise_14",
+        "seconds": 0.8712,
+        "peak_pcm16": 25385
+      },
+      {
+        "id": "kw_praise_15",
+        "seconds": 0.4338,
+        "peak_pcm16": 30798
+      },
+      {
+        "id": "kw_praise_16",
+        "seconds": 0.8813,
+        "peak_pcm16": 19837
+      },
+      {
+        "id": "kw_praise_17",
+        "seconds": 0.8741,
+        "peak_pcm16": 27915
+      },
+      {
+        "id": "kw_praise_18",
+        "seconds": 0.8508,
+        "peak_pcm16": 28469
+      },
+      {
+        "id": "kw_praise_19",
+        "seconds": 0.8816,
+        "peak_pcm16": 23071
+      },
+      {
+        "id": "kw_praise_20",
+        "seconds": 0.874,
+        "peak_pcm16": 22547
+      },
+      {
+        "id": "kw_shutter",
+        "seconds": 0.0873,
+        "peak_pcm16": 10996
+      }
+    ]
+  },
+  "application_validation": {
+    "legacy_tests_passed": 85,
+    "voice_tests_passed": 12,
+    "total_passed": 97,
+    "failures": 0,
+    "errors": 0,
+    "skipped": 0,
+    "lint_errors": 0,
+    "lint_warnings": 184,
+    "apk_audio_files_verified": 69,
+    "real_device_verified": false,
+    "commands": [
+      "./gradlew testDebugUnitTest assembleDebug lintDebug --offline --no-daemon (existing tests passed; voice test cleanup then corrected)",
+      "./gradlew testDebugUnitTest --tests *SelfieVoiceTest assembleDebug lintDebug --offline --no-daemon (passed)"
+    ]
+  }
+}

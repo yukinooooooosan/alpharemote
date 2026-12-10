@@ -1,6 +1,8 @@
 <resources>
+    <item name="themed_dialog_compose_view" type="id" />
     <item name="selfie_compose_view" type="id" />
     <item name="connection_compose_view" type="id" />
     <item name="manual_compose_view" type="id" />
     <item name="about_compose_view" type="id" />
+    <item name="voice_compose_view" type="id" />
 </resources>

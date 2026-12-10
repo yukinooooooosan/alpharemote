@@ -1,6 +1,5 @@
 package org.staacks.alpharemote
 
-import android.widget.TextView
 import android.app.Dialog
 import android.content.Intent
 import android.content.pm.PackageManager
@@ -33,10 +32,15 @@ class StartupTest {
         checkLauncherScreen()
     }
 
-    @Test fun fourTabsOpenWithConnectionScreen() {
+    @Test fun fiveTabsOpenWithConnectionScreen() {
         Robolectric.buildActivity(MainActivity::class.java).use { controller ->
             val activity = controller.setup().get()
             assertNotNull(activity.findViewById<ComposeView>(R.id.nav_view))
+            activity.navigateTo(R.id.navigation_voice)
+            shadowOf(Looper.getMainLooper()).idle()
+            assertNotNull(activity.findViewById<ComposeView>(R.id.voice_compose_view))
+            assertEquals(R.id.navigation_voice,
+                activity.findNavController(R.id.nav_host_fragment_activity_main).currentDestination?.id)
             activity.navigateTo(R.id.navigation_settings)
             shadowOf(Looper.getMainLooper()).idle()
             assertNotNull(activity.findViewById<ComposeView>(R.id.connection_compose_view))
@@ -80,11 +84,8 @@ class StartupTest {
         (host.childFragmentManager.primaryNavigationFragment as AboutFragment).showLicense()
         shadowOf(Looper.getMainLooper()).idle()
         val dialog: Dialog = ShadowDialog.getLatestDialog()
-        val text = dialog.findViewById<TextView>(R.id.license_text).text.toString()
-        assertTrue(text.contains("GNU GENERAL PUBLIC LICENSE"))
-        assertTrue(text.contains("END OF TERMS AND CONDITIONS"))
-        val bundled = activity.assets.open("GPL-3.0.txt").bufferedReader().use { it.readText() }
-        assertEquals(bundled, text)
+        assertNotNull(dialog.findViewById<ComposeView>(R.id.themed_dialog_compose_view))
+        // Exact bundled text and scrolling are checked through Compose in AppFlowTest.
         dialog.dismiss()
         shadowOf(Looper.getMainLooper()).idle()
     }

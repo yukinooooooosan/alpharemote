@@ -1,0 +1,5 @@
+<resources>
+    <string name="kawaii_connection_ready">接続できたよ！</string>
+    <string name="kawaii_connection_waiting">カメラとつながろう</string>
+    <string name="ui_skin_global_hint">選んだスキンを、すべてのタブに反映します。kawaiiはSELFIE・あそびかたと同じ、明るいプリクラ風のデザインです。</string>
+</resources>

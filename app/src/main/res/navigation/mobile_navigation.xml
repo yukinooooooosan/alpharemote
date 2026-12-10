@@ -7,6 +7,8 @@
 
     <fragment android:id="@+id/navigation_selfie" android:name="org.staacks.alpharemote.ui.selfie.SelfieFragment" android:label="@string/selfie_title" />
 
+    <fragment android:id="@+id/navigation_voice" android:name="org.staacks.alpharemote.ui.voice.VoiceFragment" android:label="@string/voice_title" />
+
     <fragment android:id="@+id/navigation_manual" android:name="org.staacks.alpharemote.ui.manual.ManualFragment" android:label="@string/manual_title" />
 
     <fragment

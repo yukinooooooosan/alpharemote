@@ -55,6 +55,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.tooling.preview.Preview
 import org.staacks.alpharemote.ui.appearance.AppSkin
+import org.staacks.alpharemote.ui.components.SelfieBackdrop
+import org.staacks.alpharemote.ui.components.KawaiiBadge
+import org.staacks.alpharemote.ui.components.KawaiiLabel
+import org.staacks.alpharemote.ui.components.kawaiiCardFrame
+import org.staacks.alpharemote.ui.components.drawKawaiiCamera
 import org.staacks.alpharemote.ui.selfie.SelfieTheme
 import org.staacks.alpharemote.R
 import org.staacks.alpharemote.ui.selfie.Kawaii
@@ -75,8 +80,7 @@ fun KawaiiManualScreen() {
     val loop = rememberInfiniteTransition(label = "kawaii_manual")
     val bob = rememberBob(loop)
     val spin = animateFloatLoop(loop, "manual_spin", 0f, 360f, 6000, RepeatMode.Restart, LinearEasing)
-    Box(Modifier.fillMaxSize().testTag("manual_screen").drawBehind { polkaDots(Color(0xFFFFD3EA)) }) {
-        StitchedFrame()
+    SelfieBackdrop(Modifier.fillMaxSize().testTag("manual_screen")) {
         Canvas(Modifier.align(Alignment.TopEnd).padding(top = 40.dp, end = 30.dp).size(30.dp).clearAndSetSemantics {}) {
             rotate(spin.value) { star(center, size.width / 2, Kawaii.Yellow) }
         }
@@ -130,12 +134,7 @@ private fun FlowChips() {
 
 @Composable
 private fun FlowChip(text: Int, fill: Color, ink: Color, tilt: Float) {
-    val shape = RoundedCornerShape(14.dp)
-    Text(stringResource(text), Modifier.graphicsLayer { rotationZ = tilt }
-        .background(Kawaii.Plum, shape).padding(bottom = 3.dp)
-        .background(fill, shape).border(BorderStroke(3.dp, Color.White), shape)
-        .padding(horizontal = 11.dp, vertical = 5.dp),
-        color = ink, fontFamily = Kawaii.Pop, fontSize = 15.sp)
+    KawaiiLabel(stringResource(text), fill, ink, tilt)
 }
 
 @Composable
@@ -147,8 +146,7 @@ private fun FlowArrow() {
 private fun Step(number: Int, color: Color, tilt: Float, title: Int, body: Int, note: Int?, illustration: Boolean = false) {
     val shape = RoundedCornerShape(28.dp)
     Box(Modifier.fillMaxWidth().padding(top = 14.dp).testTag("kawaii_step_$number")) {
-        Column(Modifier.fillMaxWidth().background(Kawaii.Plum, shape).padding(bottom = 6.dp)
-            .background(Color.White, shape).border(BorderStroke(5.dp, Kawaii.Plum), shape)
+        Column(Modifier.fillMaxWidth().kawaiiCardFrame(shape)
             .padding(start = 74.dp, end = 18.dp, top = 18.dp, bottom = 18.dp)
             .semantics(mergeDescendants = true) {}) {
             Text(stringResource(title), Modifier.padding(bottom = 6.dp).semantics { heading() },
@@ -161,10 +159,8 @@ private fun Step(number: Int, color: Color, tilt: Float, title: Int, body: Int, 
             }
             if (illustration) PlacementIllustration(Modifier.padding(top = 12.dp).offset(x = (-40).dp))
         }
-        Box(Modifier.offset(x = (-10).dp, y = (-14).dp).size(66.dp).graphicsLayer { rotationZ = tilt }
-            .background(Kawaii.Plum, CircleShape).padding(bottom = 4.dp)
-            .background(color, CircleShape).border(BorderStroke(5.dp, Color.White), CircleShape)
-            .clearAndSetSemantics {}, contentAlignment = Alignment.Center) {
+        KawaiiBadge(color, Modifier.offset(x = (-10).dp, y = (-14).dp).size(66.dp)
+            .graphicsLayer { rotationZ = tilt }.clearAndSetSemantics {}) {
             Text(number.toString(), color = Color.White, fontFamily = Kawaii.Pop, fontSize = 30.sp)
         }
     }
@@ -182,12 +178,7 @@ private fun PlacementIllustration(modifier: Modifier) {
                 drawLine(ink, Offset(36f, 64f), Offset(20f, 116f), 4f, StrokeCap.Round)
                 drawLine(ink, Offset(44f, 64f), Offset(44f, 116f), 4f, StrokeCap.Round)
                 drawLine(ink, Offset(52f, 64f), Offset(68f, 116f), 4f, StrokeCap.Round)
-                drawRoundRect(Kawaii.Pink, Offset(26f, 20f), Size(18f, 12f), CornerRadius(4f))
-                drawRoundRect(ink, Offset(26f, 20f), Size(18f, 12f), CornerRadius(4f), style = line)
-                drawRoundRect(Kawaii.Pink, Offset(14f, 28f), Size(60f, 40f), CornerRadius(10f))
-                drawRoundRect(ink, Offset(14f, 28f), Size(60f, 40f), CornerRadius(10f), style = line)
-                drawCircle(Color.White, 12f, Offset(44f, 48f))
-                drawCircle(ink, 12f, Offset(44f, 48f), style = line)
+                drawKawaiiCamera()
                 drawRoundRect(Color.White, Offset(84f, 46f), Size(26f, 44f), CornerRadius(6f))
                 drawRoundRect(ink, Offset(84f, 46f), Size(26f, 44f), CornerRadius(6f), style = line)
                 drawRoundRect(Color(0xFFFFD3EA), Offset(89f, 52f), Size(16f, 28f), CornerRadius(3f))

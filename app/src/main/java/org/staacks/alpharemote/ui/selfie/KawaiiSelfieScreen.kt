@@ -69,6 +69,7 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import androidx.compose.ui.zIndex
 import org.staacks.alpharemote.R
+import org.staacks.alpharemote.ui.components.kawaiiCardFrame
 import org.staacks.alpharemote.selfie.SelfiePhase
 import org.staacks.alpharemote.selfie.SelfieSettings
 import org.staacks.alpharemote.selfie.SelfieShotResult
@@ -144,6 +145,7 @@ internal fun kawaiiScene(state: SelfieUiState, show: SelfieShowState): KawaiiSce
 
 /** kawaii palette, fonts and shapes; shared with the kawaii manual. */
 internal object Kawaii {
+    val Background = Color(0xFFFFD3EA)
     val Pink = Color(0xFFFF2E93)
     val Plum = Color(0xFF3B1030)
     val DeepPlum = Color(0xFF7A1F5C)
@@ -163,7 +165,7 @@ internal object Kawaii {
 }
 
 private fun sceneColor(scene: KawaiiScene, tick: Int): Color = when (scene) {
-    KawaiiScene.IDLE -> Color(0xFFFFD3EA)
+    KawaiiScene.IDLE -> Kawaii.Background
     KawaiiScene.COUNTDOWN -> Kawaii.Countdown[tick.mod(Kawaii.Countdown.size)]
     KawaiiScene.FOCUS -> Color(0xFFCBE9FF)
     KawaiiScene.CELEBRATE -> Color(0xFFFFF6B8)
@@ -441,9 +443,7 @@ internal fun StickerText(text: String, size: TextUnit, color: Color, modifier: M
 
 @Composable
 internal fun StickerCard(modifier: Modifier = Modifier, content: @Composable ColumnScope.() -> Unit) {
-    val shape = RoundedCornerShape(28.dp)
-    Column(modifier.background(Kawaii.Plum, shape).padding(bottom = 6.dp)
-        .background(Color.White, shape).border(BorderStroke(5.dp, Kawaii.Plum), shape)
+    Column(modifier.kawaiiCardFrame()
         .padding(horizontal = 22.dp, vertical = 12.dp),
         horizontalAlignment = Alignment.CenterHorizontally, content = content)
 }

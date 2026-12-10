@@ -25,11 +25,15 @@ import androidx.compose.ui.semantics.clearAndSetSemantics
 import org.staacks.alpharemote.ui.appearance.AppSkin
 import org.staacks.alpharemote.ui.selfie.FinderFonts
 import org.staacks.alpharemote.ui.selfie.LocalSelfieSkin
+import org.staacks.alpharemote.ui.selfie.StickerText
+import org.staacks.alpharemote.ui.selfie.Kawaii
+import org.staacks.alpharemote.ui.selfie.KawaiiPill
+import androidx.compose.ui.graphics.Color
 
 /** Shared visual components. All actions belong to their runtime adapters. */
 @Composable
 fun SelfiePage(tag: String, content: @Composable ColumnScope.() -> Unit) {
-    Surface(Modifier.fillMaxSize().testTag(tag), color = MaterialTheme.colorScheme.background) {
+    SelfieBackdrop(Modifier.fillMaxSize().testTag(tag)) {
         Column(Modifier.fillMaxSize()
             .windowInsetsPadding(WindowInsets.safeDrawing.only(WindowInsetsSides.Top + WindowInsetsSides.Horizontal))
             .verticalScroll(rememberScrollState()).padding(horizontal = 24.dp, vertical = 24.dp),
@@ -39,6 +43,15 @@ fun SelfiePage(tag: String, content: @Composable ColumnScope.() -> Unit) {
 
 @Composable
 fun SelfiePageTitle(title: String, subtitle: String? = null, eyebrow: String? = null) {
+    if (LocalSelfieSkin.current == AppSkin.KAWAII) {
+        Column(Modifier.fillMaxWidth().padding(vertical = 8.dp), horizontalAlignment = Alignment.CenterHorizontally,
+            verticalArrangement = Arrangement.spacedBy(16.dp)) {
+            StickerText(title, 40.sp, Kawaii.Pink, stroke = 12.dp,
+                modifier = Modifier.semantics { heading() })
+            subtitle?.let { KawaiiPill(it) }
+        }
+        return
+    }
     Column(verticalArrangement = Arrangement.spacedBy(8.dp)) {
         // Simple skin: a camera-style readout above the title, as on the viewfinder.
         if (eyebrow != null && LocalSelfieSkin.current == AppSkin.SIMPLE) {
@@ -48,7 +61,6 @@ fun SelfiePageTitle(title: String, subtitle: String? = null, eyebrow: String? = 
         Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
             Text(title, style = MaterialTheme.typography.headlineLarge,
                 modifier = Modifier.weight(1f).semantics { heading() })
-            if (LocalSelfieSkin.current == AppSkin.KAWAII) KawaiiAccent()
         }
         subtitle?.let { SelfieNote(it) }
     }
@@ -57,14 +69,23 @@ fun SelfiePageTitle(title: String, subtitle: String? = null, eyebrow: String? = 
 @Composable
 fun SelfieSection(title: String? = null, content: @Composable ColumnScope.() -> Unit) {
     Column(verticalArrangement = Arrangement.spacedBy(12.dp)) {
-        title?.let { Text(it, style = MaterialTheme.typography.titleSmall,
-            color = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.semantics { heading() }) }
-        Surface(shape = RoundedCornerShape(if (LocalSelfieSkin.current == AppSkin.KAWAII) 32.dp else 16.dp),
-            border = BorderStroke(1.dp, MaterialTheme.colorScheme.outlineVariant),
-            color = MaterialTheme.colorScheme.surfaceContainerLow) {
+        title?.let { SelfieSectionTitle(it) }
+        SelfiePanel {
             Column(Modifier.fillMaxWidth().padding(20.dp), verticalArrangement = Arrangement.spacedBy(16.dp), content = content)
         }
     }
+}
+
+@Composable
+fun SelfieSectionTitle(title: String, modifier: Modifier = Modifier) {
+    val kawaii = LocalSelfieSkin.current == AppSkin.KAWAII
+    if (kawaii) {
+        KawaiiLabel(title, Kawaii.Yellow, Kawaii.Plum, tilt = -2f, modifier = modifier.semantics { heading() })
+        return
+    }
+    Text(title, modifier.semantics { heading() },
+        style = MaterialTheme.typography.titleSmall,
+        color = MaterialTheme.colorScheme.onSurfaceVariant)
 }
 
 @Composable
@@ -76,17 +97,25 @@ fun SelfieNote(text: String, modifier: Modifier = Modifier) {
 fun SelfiePrimaryButton(label: String, onClick: () -> Unit, modifier: Modifier = Modifier,
                         enabled: Boolean = true, stopping: Boolean = false) {
     val kawaii = LocalSelfieSkin.current == AppSkin.KAWAII
+    if (kawaii) {
+        val shape = RoundedCornerShape(48.dp)
+        Box(Modifier.fillMaxWidth().background(if (stopping) Kawaii.Plum else Kawaii.DeepPlum, shape).padding(bottom = 8.dp)) {
+            Button(onClick, modifier.fillMaxWidth().heightIn(min = 80.dp), enabled = enabled, shape = shape,
+                border = BorderStroke(if (stopping) 5.dp else 6.dp, if (stopping) Kawaii.Plum else Color.White),
+                colors = ButtonDefaults.buttonColors(containerColor = if (stopping) Color.White else Kawaii.Pink,
+                    contentColor = if (stopping) Kawaii.Plum else Color.White)) {
+                Text(label, fontFamily = Kawaii.Pop, fontSize = 24.sp, textAlign = TextAlign.Center)
+            }
+        }
+        return
+    }
     Button(onClick, modifier.fillMaxWidth().heightIn(min = 80.dp), enabled = enabled,
-        shape = RoundedCornerShape(if (kawaii) 36.dp else 28.dp),
-        border = if (kawaii) BorderStroke(2.dp, MaterialTheme.colorScheme.primary.copy(alpha = .45f)) else null,
-        elevation = if (kawaii) ButtonDefaults.buttonElevation(defaultElevation = 3.dp, pressedElevation = 1.dp)
-            else ButtonDefaults.buttonElevation(),
+        shape = RoundedCornerShape(28.dp),
         // STOP is the only control while shooting: high-contrast inverse colors in every skin and theme.
         colors = if (stopping) ButtonDefaults.buttonColors(containerColor = MaterialTheme.colorScheme.onBackground,
             contentColor = MaterialTheme.colorScheme.background) else ButtonDefaults.buttonColors()) {
         Text(label, style = MaterialTheme.typography.titleLarge,
-            fontWeight = if (kawaii) FontWeight.ExtraBold else FontWeight.SemiBold,
-            letterSpacing = if (kawaii) 2.sp else 0.sp)
+            fontWeight = FontWeight.SemiBold)
     }
 }
 

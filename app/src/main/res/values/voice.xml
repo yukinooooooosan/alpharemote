@@ -1,0 +1,16 @@
+<resources>
+    <string name="voice_title">音声</string>
+    <string name="voice_actor">ボイスアクター</string>
+    <string name="voice_tap_to_play">セリフをタップして再生</string>
+    <string name="voice_now_playing">再生中：%1$s</string>
+    <string name="voice_playing">再生中</string>
+    <string name="voice_stop">停止</string>
+    <string name="voice_shooting">撮影中は手動再生をお休みします</string>
+    <string name="voice_volume_hint">音量はスマホのアラーム音量で調整できます</string>
+    <string name="voice_category_pose">ポーズ</string>
+    <string name="voice_category_praise">褒め言葉</string>
+    <string name="voice_category_flow">撮影の案内</string>
+    <string name="voice_category_result">撮影回数</string>
+    <string name="voice_category_effect">効果音</string>
+    <string name="voice_shutter">シャッター音</string>
+</resources>

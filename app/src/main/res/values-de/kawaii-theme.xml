@@ -1,0 +1,5 @@
+<resources>
+    <string name="kawaii_connection_ready">Verbunden!</string>
+    <string name="kawaii_connection_waiting">Mit der Kamera verbinden</string>
+    <string name="ui_skin_global_hint">Das Design gilt für alle Tabs. kawaii verwendet überall den hellen Purikura-Stil des SELFIE-Tabs und der Anleitung.</string>
+</resources>

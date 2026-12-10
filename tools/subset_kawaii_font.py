@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Subset Mochiy Pop One (SIL OFL 1.1) to the glyphs the kawaii screen uses.
+"""Subset Mochiy Pop One (SIL OFL 1.1) to the glyphs the kawaii theme uses.
 
 Usage: python3 tools/subset_kawaii_font.py path/to/MochiyPopOne-Regular.ttf
 Source: https://github.com/google/fonts/tree/main/ofl/mochiypopone (no Reserved Font Name).
@@ -14,7 +14,10 @@ from fontTools import subset
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "app/src/main/res/font/mochiy_pop_one.ttf"
-SOURCES = [ROOT / "app/src/main/res/values/kawaii.xml"]
+# Headings now appear across every tab and in dialogs. Include translations so
+# new screen titles do not unexpectedly mix the pop face with fallback glyphs.
+SOURCES = list((ROOT / "app/src/main/res/values").glob("*.xml"))
+SOURCES += list((ROOT / "app/src/main/res/values-de").glob("*.xml"))
 
 base = set(chr(c) for c in range(0x20, 0x7F))            # ASCII
 base |= set(chr(c) for c in range(0x3041, 0x3097))       # hiragana

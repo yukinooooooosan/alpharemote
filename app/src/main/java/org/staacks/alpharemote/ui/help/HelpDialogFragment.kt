@@ -3,47 +3,36 @@ package org.staacks.alpharemote.ui.help
 import android.content.Intent
 import android.net.Uri
 import android.os.Bundle
-import android.view.LayoutInflater
-import android.view.View
-import android.view.ViewGroup
-import androidx.lifecycle.ViewModelProvider
-import org.staacks.alpharemote.databinding.DialogFragmentHelpBinding
-import com.google.android.material.bottomsheet.BottomSheetDialogFragment
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.testTag
+import androidx.compose.ui.res.stringResource
+import org.staacks.alpharemote.R
+import org.staacks.alpharemote.ui.components.SelfieNote
+import org.staacks.alpharemote.ui.components.SelfieTextDialog
+import org.staacks.alpharemote.ui.components.ThemedTextDialogFragment
 
-class HelpDialogFragment : BottomSheetDialogFragment() {
-    private var _binding: DialogFragmentHelpBinding? = null
-    private val binding get() = _binding!!
-    private var setupTitleId: Int? = null
-    private var setupTextId: Int? = null
-
+class HelpDialogFragment : ThemedTextDialogFragment() {
     fun setContent(titleId: Int, textId: Int) = also {
-        setupTitleId = titleId
-        setupTextId = textId
+        arguments = Bundle().apply { putInt("title", titleId); putInt("text", textId) }
     }
 
-    override fun onCreateView(inflater: LayoutInflater, container: ViewGroup?, savedInstanceState: Bundle?): View {
-         val helpViewModel = ViewModelProvider(this)[HelpDialogViewModel::class.java]
-        setupTextId?.let {
-            helpViewModel.textId = it
+    @Composable
+    override fun DialogBody() {
+        SelfieTextDialog(
+            stringResource(requireArguments().getInt("title")),
+            stringResource(requireArguments().getInt("text")), ::dismiss
+        ) {
+            SelfieNote(stringResource(R.string.faq_more))
+            val url = stringResource(R.string.faq_url)
+            TextButton({ openURL(url) }, Modifier.fillMaxWidth().testTag("help_faq")) {
+                Text(stringResource(R.string.faq))
+            }
         }
-        setupTitleId?.let {
-            helpViewModel.titleId = it
-        }
-
-        _binding = DialogFragmentHelpBinding.inflate(layoutInflater)
-        binding.viewModel = helpViewModel
-        binding.fragment = this
-        return binding.root
     }
 
-    override fun onDestroyView() {
-        super.onDestroyView()
-        _binding = null
-    }
-
-    fun openURL(target: String) {
-        val uri = Uri.parse(target)
-        val intent = Intent(Intent.ACTION_VIEW, uri)
-        startActivity(intent)
-    }
+    fun openURL(target: String) { startActivity(Intent(Intent.ACTION_VIEW, Uri.parse(target))) }
 }

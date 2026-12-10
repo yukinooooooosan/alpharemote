@@ -2,6 +2,7 @@
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
     <item android:id="@+id/navigation_selfie" android:icon="@drawable/ic_camera_black_24dp" android:title="@string/selfie_title" />
+    <item android:id="@+id/navigation_voice" android:icon="@drawable/ic_voice" android:title="@string/voice_title" />
 
     <item
         android:id="@+id/navigation_settings"

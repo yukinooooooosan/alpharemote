@@ -33,7 +33,7 @@ import androidx.fragment.app.Fragment
 import org.staacks.alpharemote.ui.appearance.AppearanceViewModel
 import org.staacks.alpharemote.ui.appearance.RuntimeSelfieTheme
 import androidx.lifecycle.ViewModelProvider
-import com.google.android.material.dialog.MaterialAlertDialogBuilder
+import org.staacks.alpharemote.ui.appearance.AppSkin
 import org.staacks.alpharemote.MainActivity
 import org.staacks.alpharemote.R
 import org.staacks.alpharemote.service.AlphaRemoteService
@@ -154,7 +154,7 @@ class SettingsFragment : Fragment() {
     }
 
     private fun executePair() {
-        AlertDialog.Builder(requireContext())
+        confirmationDialog()
             .setTitle(R.string.settings_camera_add)
             .setMessage(R.string.settings_camera_add_info)
             .setCancelable(true)
@@ -176,7 +176,7 @@ class SettingsFragment : Fragment() {
     }
 
     private fun unpair() {
-        AlertDialog.Builder(requireContext())
+        confirmationDialog()
             .setTitle(R.string.settings_camera_remove)
             .setMessage(R.string.settings_camera_remove_question)
             .setCancelable(true)
@@ -204,7 +204,7 @@ class SettingsFragment : Fragment() {
 
     private fun requestBluetoothPermission(launcher: ActivityResultLauncher<String>, skipRationale: Boolean) {
         if (!skipRationale && shouldShowRequestPermissionRationale(Manifest.permission.BLUETOOTH_CONNECT)) {
-            MaterialAlertDialogBuilder(requireContext())
+            confirmationDialog()
                 .setMessage(R.string.permission_bluetooth_rationale)
                 .setPositiveButton(android.R.string.ok) { _, _ -> launcher.launch(Manifest.permission.BLUETOOTH_CONNECT) }
                 .setNegativeButton(android.R.string.cancel, null)
@@ -220,7 +220,7 @@ class SettingsFragment : Fragment() {
         if (skipRationale)
             notificationsRequestPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
         else {
-            MaterialAlertDialogBuilder(requireContext())
+            confirmationDialog()
                 .setMessage(R.string.permission_notification_rationale)
                 .setPositiveButton(android.R.string.ok) { _, _ ->
                     notificationsRequestPermissionLauncher.launch(Manifest.permission.POST_NOTIFICATIONS)
@@ -229,6 +229,13 @@ class SettingsFragment : Fragment() {
                 .create()
                 .show()
         }
+    }
+
+    private fun confirmationDialog(): AlertDialog.Builder {
+        val skin = ViewModelProvider(requireActivity())[AppearanceViewModel::class.java].skin.value
+        return if (skin == AppSkin.KAWAII)
+            AlertDialog.Builder(requireContext(), R.style.ThemeOverlay_Selfie_KawaiiDialog)
+        else AlertDialog.Builder(requireContext())
     }
 
     private val bluetoothRequestPermissionLauncher = registerForActivityResult(ActivityResultContracts.RequestPermission()) { isGranted ->

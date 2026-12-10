@@ -58,10 +58,11 @@ class MainActivity : AppCompatActivity() {
         navigateTo(startPage)
     }
 
-    /** Simple is always dark (viewfinder), so its bar icons stay light; kawaii follows the system theme. */
+    /** Both skins use fixed palettes: kawaii stays bright like its SELFIE and manual screens. */
     private fun applySystemBars(skin: AppSkin) {
         if (skin == AppSkin.KAWAII) {
-            enableEdgeToEdge()
+            val light = SystemBarStyle.light(android.graphics.Color.TRANSPARENT, android.graphics.Color.TRANSPARENT)
+            enableEdgeToEdge(statusBarStyle = light, navigationBarStyle = light)
         } else {
             val dark = SystemBarStyle.dark(android.graphics.Color.TRANSPARENT)
             enableEdgeToEdge(statusBarStyle = dark, navigationBarStyle = dark)
@@ -78,7 +79,7 @@ class MainActivity : AppCompatActivity() {
 
     fun navigateTo(id: Int) {
         val target = when (id) {
-            R.id.navigation_selfie, R.id.navigation_settings, R.id.navigation_manual, R.id.navigation_about -> id
+            R.id.navigation_selfie, R.id.navigation_voice, R.id.navigation_settings, R.id.navigation_manual, R.id.navigation_about -> id
             else -> R.id.navigation_selfie
         }
         val nav = findNavController(R.id.nav_host_fragment_activity_main)

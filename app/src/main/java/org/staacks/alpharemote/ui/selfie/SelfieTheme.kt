@@ -2,6 +2,9 @@ package org.staacks.alpharemote.ui.selfie
 
 import androidx.compose.foundation.isSystemInDarkTheme
 import androidx.compose.material3.Typography
+import androidx.compose.material3.Shapes
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.ui.unit.dp
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.darkColorScheme
 import androidx.compose.material3.lightColorScheme
@@ -39,38 +42,35 @@ object FinderFonts {
 
 val LocalSelfieSkin = staticCompositionLocalOf { AppSkin.SIMPLE }
 
-private val KawaiiLightColors = lightColorScheme(
-    primary = Color(0xFFB82F75), onPrimary = Color.White,
-    primaryContainer = Color(0xFFFFD8EB), onPrimaryContainer = Color(0xFF61123F),
-    secondary = Color(0xFF7850A0), onSecondary = Color.White,
-    secondaryContainer = Color(0xFFEEDDFA), onSecondaryContainer = Color(0xFF482763),
-    background = Color(0xFFFFF5FA), onBackground = Color(0xFF412535),
-    surface = Color(0xFFFFFDFF), onSurface = Color(0xFF412535),
-    surfaceContainerLow = Color(0xFFFFFDFF), surfaceContainer = Color(0xFFFFE9F4),
-    surfaceContainerHighest = Color(0xFFF2E6FB), onSurfaceVariant = Color(0xFF795068),
-    outline = Color(0xFFBC80A2), outlineVariant = Color(0xFFEAC2D9),
+// Match the original SELFIE and manual: bright purikura colors in every system theme.
+private val KawaiiColors = lightColorScheme(
+    primary = Kawaii.DeepPlum, onPrimary = Color.White,
+    primaryContainer = Kawaii.Background, onPrimaryContainer = Kawaii.Plum,
+    secondary = Kawaii.Purple, onSecondary = Color.White,
+    secondaryContainer = Color(0xFFE3D6FF), onSecondaryContainer = Kawaii.Plum,
+    background = Kawaii.Background, onBackground = Kawaii.Plum,
+    surface = Color.White, onSurface = Kawaii.Plum,
+    surfaceContainerLowest = Color.White, surfaceContainerLow = Color.White,
+    surfaceContainer = Color(0xFFFFE9F4), surfaceContainerHigh = Color(0xFFFFE9F4),
+    surfaceContainerHighest = Kawaii.Background, onSurfaceVariant = Kawaii.DeepPlum,
+    outline = Kawaii.Plum, outlineVariant = Kawaii.Plum,
     error = Color(0xFFB3261E), onError = Color.White,
-)
-private val KawaiiDarkColors = darkColorScheme(
-    primary = Color(0xFFF5A5D1), onPrimary = Color(0xFF591239),
-    primaryContainer = Color(0xFF65324E), onPrimaryContainer = Color(0xFFFFD8EB),
-    secondary = Color(0xFFDDB9F7), onSecondary = Color(0xFF422452),
-    secondaryContainer = Color(0xFF4C345D), onSecondaryContainer = Color(0xFFF3DAFF),
-    background = Color(0xFF261823), onBackground = Color(0xFFFFEAF5),
-    surface = Color(0xFF4A293E), onSurface = Color(0xFFFFEAF5),
-    surfaceContainerLow = Color(0xFF34222F), surfaceContainer = Color(0xFF3D2838),
-    surfaceContainerHighest = Color(0xFF443047), onSurfaceVariant = Color(0xFFDEB7D0),
-    outline = Color(0xFFBC83A8), outlineVariant = Color(0xFF78516D),
-    error = Color(0xFFFFB4AB),
 )
 private val SimpleTypography = Typography()
 private val KawaiiTypography = SimpleTypography.copy(
-    headlineLarge = SimpleTypography.headlineLarge.copy(fontWeight = FontWeight.ExtraBold),
-    headlineSmall = SimpleTypography.headlineSmall.copy(fontWeight = FontWeight.Bold),
-    titleLarge = SimpleTypography.titleLarge.copy(fontWeight = FontWeight.ExtraBold),
-    titleMedium = SimpleTypography.titleMedium.copy(fontWeight = FontWeight.Bold),
-    titleSmall = SimpleTypography.titleSmall.copy(fontWeight = FontWeight.Bold),
-    labelLarge = SimpleTypography.labelLarge.copy(fontWeight = FontWeight.SemiBold),
+    headlineLarge = SimpleTypography.headlineLarge.copy(fontFamily = Kawaii.Pop, fontWeight = FontWeight.Normal),
+    headlineSmall = SimpleTypography.headlineSmall.copy(fontFamily = Kawaii.Pop, fontWeight = FontWeight.Normal),
+    titleLarge = SimpleTypography.titleLarge.copy(fontFamily = Kawaii.Pop, fontWeight = FontWeight.Normal),
+    titleMedium = SimpleTypography.titleMedium.copy(fontFamily = Kawaii.Pop, fontWeight = FontWeight.Normal),
+    titleSmall = SimpleTypography.titleSmall.copy(fontWeight = FontWeight.Black),
+    labelLarge = SimpleTypography.labelLarge.copy(fontWeight = FontWeight.Black),
+    bodyLarge = SimpleTypography.bodyLarge.copy(fontWeight = FontWeight.Bold),
+    bodyMedium = SimpleTypography.bodyMedium.copy(fontWeight = FontWeight.Bold),
+    bodySmall = SimpleTypography.bodySmall.copy(fontWeight = FontWeight.Bold),
+)
+private val KawaiiShapes = Shapes(
+    extraSmall = RoundedCornerShape(12.dp), small = RoundedCornerShape(16.dp),
+    medium = RoundedCornerShape(20.dp), large = RoundedCornerShape(28.dp), extraLarge = RoundedCornerShape(32.dp),
 )
 
 @Composable
@@ -78,10 +78,11 @@ fun SelfieTheme(darkTheme: Boolean = isSystemInDarkTheme(), skin: AppSkin = AppS
                 content: @Composable () -> Unit) {
     val colors = when (skin) {
         AppSkin.SIMPLE -> FinderColors
-        AppSkin.KAWAII -> if (darkTheme) KawaiiDarkColors else KawaiiLightColors
+        AppSkin.KAWAII -> KawaiiColors
     }
     CompositionLocalProvider(LocalSelfieSkin provides skin) {
         MaterialTheme(colorScheme = colors,
-            typography = if (skin == AppSkin.KAWAII) KawaiiTypography else SimpleTypography, content = content)
+            typography = if (skin == AppSkin.KAWAII) KawaiiTypography else SimpleTypography,
+            shapes = if (skin == AppSkin.KAWAII) KawaiiShapes else Shapes(), content = content)
     }
 }

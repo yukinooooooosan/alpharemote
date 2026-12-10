@@ -1,0 +1,14 @@
+<resources>
+    <color name="kawaii_dialog_surface">#FFFFFF</color>
+    <color name="kawaii_dialog_ink">#3B1030</color>
+    <color name="kawaii_dialog_accent">#7A1F5C</color>
+    <color name="kawaii_dialog_outline">#3B1030</color>
+    <style name="ThemeOverlay.Selfie.KawaiiDialog" parent="@android:style/Theme.Material.Light.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/kawaii_dialog_background</item>
+        <item name="android:colorBackground">@color/kawaii_dialog_surface</item>
+        <item name="android:textColorPrimary">@color/kawaii_dialog_ink</item>
+        <item name="android:textColorSecondary">@color/kawaii_dialog_ink</item>
+        <item name="android:colorAccent">@color/kawaii_dialog_accent</item>
+        <item name="colorAccent">@color/kawaii_dialog_accent</item>
+    </style>
+</resources>

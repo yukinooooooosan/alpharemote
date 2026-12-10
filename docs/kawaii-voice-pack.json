@@ -1,0 +1,632 @@
+{
+  "format_version": 1,
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Zephyr",
+  "language": "ja-JP",
+  "license": "GPL-3.0-only",
+  "selected_reference": "kw_praise_01-zephyr-punchy-slightly-higher",
+  "common_style": "日本語。友達の最高のポーズを見て、本気でテンションが上がって即座に褒める成人女性。指定のセリフだけを読む。声のベースは自然な中音域からほんの少しだけ高めの、芯のある明るい地声。その音域を保ったまま、とても元気に、快活に、前へ飛び出すような勢いで話す。落ち着いた声や静かな声にはしない。喜びを声の張り、はっきりした強弱、鋭いアタックと軽快なリズムで表す。最初の音をパッと明るく出し、セリフ全体をひと息の軽快な掛け声として弾ませる。抑揚は小さく閉じ込めず、生き生きと動かすが、全体の音程を高く持ち上げたり、語尾を甲高く跳ね上げたりしない。高い裏声、甘えた猫撫で声、鼻にかけた声、息っぽさは避ける。母音も語尾も伸ばさず、最後をピタッと気持ちよく切る。歯切れよく、リズミカルに。余分な言葉や笑い声は入れない。",
+  "processing": {
+    "format": "OGG/Opus",
+    "sample_rate": 48000,
+    "channels": 1,
+    "bitrate": "64k",
+    "target_lufs": -16,
+    "true_peak_db": -1.5,
+    "max_tempo": 1.85
+  },
+  "clips": [
+    {
+      "id": "kw_intro",
+      "category": "flow",
+      "screen": "とるよ〜！",
+      "script_text": "撮影スタート！スマホからはなれて、位置についてね〜！",
+      "text": "撮影スタート！位置についてね！",
+      "max_seconds": 2.5,
+      "direction": "元気で明瞭な撮影の案内。"
+    },
+    {
+      "id": "kw_pose_lead_first",
+      "category": "flow",
+      "screen": "さいしょのポーズは…",
+      "script_text": "さいしょのポーズは〜？",
+      "text": "さいしょのポーズ！",
+      "max_seconds": 0.9,
+      "direction": "元気で明瞭な撮影の案内。"
+    },
+    {
+      "id": "kw_count_3",
+      "category": "flow",
+      "screen": "3",
+      "script_text": "さん！",
+      "text": "さん！",
+      "max_seconds": 0.7,
+      "direction": "カウントの数字を一語だけ、短く歯切れよく、一定の拍で発音する。"
+    },
+    {
+      "id": "kw_count_2",
+      "category": "flow",
+      "screen": "2",
+      "script_text": "に！",
+      "text": "に！",
+      "max_seconds": 0.7,
+      "direction": "カウントの数字を一語だけ、短く歯切れよく、一定の拍で発音する。"
+    },
+    {
+      "id": "kw_count_1",
+      "category": "flow",
+      "screen": "1",
+      "script_text": "いち！",
+      "text": "いち！",
+      "max_seconds": 0.7,
+      "direction": "カウントの数字を一語だけ、短く歯切れよく、一定の拍で発音する。"
+    },
+    {
+      "id": "kw_cheese",
+      "category": "flow",
+      "screen": "ピント合わせ中…",
+      "script_text": "はい、チーズ！",
+      "text": "はいチーズ！",
+      "max_seconds": 1.0,
+      "direction": "元気で明瞭な撮影の案内。"
+    },
+    {
+      "id": "kw_last",
+      "category": "flow",
+      "screen": "ラスト1枚！",
+      "script_text": "ラスト1枚！",
+      "text": "ラスト1枚！",
+      "max_seconds": 0.9,
+      "direction": "元気で明瞭な撮影の案内。"
+    },
+    {
+      "id": "kw_af_fail",
+      "category": "flow",
+      "screen": "あれれ？",
+      "script_text": "あれれ？つぎいこ！",
+      "text": "あれれ？つぎいこ！",
+      "max_seconds": 1.3,
+      "direction": "軽く驚いて、すぐに明るく切り替える。短く素早く言う。"
+    },
+    {
+      "id": "kw_done",
+      "category": "flow",
+      "screen": "おつかれさま〜！",
+      "script_text": "おつかれさま〜！",
+      "text": "おつかれさま！",
+      "max_seconds": 1.2,
+      "direction": "撮影を終えた友達を、元気よく、達成感を込めてねぎらう。"
+    },
+    {
+      "id": "kw_stop",
+      "category": "flow",
+      "screen": "ストップしたよ",
+      "script_text": "ストップしたよ。また撮ろうね！",
+      "text": "ストップ！また撮ろうね！",
+      "max_seconds": 2.0,
+      "direction": "元気で明瞭な撮影の案内。"
+    },
+    {
+      "id": "kw_shots_5",
+      "category": "result",
+      "screen": "5かい中 5かい パシャッ！",
+      "script_text": "5回ぜんぶ、パシャッとできたよ！",
+      "text": "5回ぜんぶパシャッとできたよ！",
+      "max_seconds": 5.0,
+      "direction": "最後の結果を、明るく達成感を込めて、数字まで聞き取りやすく伝える。"
+    },
+    {
+      "id": "kw_shots_4",
+      "category": "result",
+      "screen": "5かい中 4かい パシャッ！",
+      "script_text": "4回パシャッとできたよ！",
+      "text": "4回パシャッとできたよ！",
+      "max_seconds": 5.0,
+      "direction": "最後の結果を、明るく達成感を込めて、数字まで聞き取りやすく伝える。"
+    },
+    {
+      "id": "kw_shots_3",
+      "category": "result",
+      "screen": "5かい中 3かい パシャッ！",
+      "script_text": "3回パシャッとできたよ！",
+      "text": "3回パシャッとできたよ！",
+      "max_seconds": 5.0,
+      "direction": "最後の結果を、明るく達成感を込めて、数字まで聞き取りやすく伝える。"
+    },
+    {
+      "id": "kw_shots_2",
+      "category": "result",
+      "screen": "5かい中 2かい パシャッ！",
+      "script_text": "2回パシャッとできたよ！",
+      "text": "2回パシャッとできたよ！",
+      "max_seconds": 5.0,
+      "direction": "最後の結果を、明るく達成感を込めて、数字まで聞き取りやすく伝える。"
+    },
+    {
+      "id": "kw_shots_1",
+      "category": "result",
+      "screen": "5かい中 1かい パシャッ！",
+      "script_text": "1回パシャッとできたよ！",
+      "text": "1回パシャッとできたよ！",
+      "max_seconds": 5.0,
+      "direction": "最後の結果を、明るく達成感を込めて、数字まで聞き取りやすく伝える。"
+    },
+    {
+      "id": "kw_shots_0",
+      "category": "result",
+      "screen": "5かい中 0かい",
+      "script_text": "あれれ、1回もパシャッとできなかった…。カメラを確認してね。",
+      "text": "あれれ1回もパシャッとできなかった。カメラを確認してね。",
+      "max_seconds": 5.0,
+      "direction": "最後の結果を、明るく達成感を込めて、数字まで聞き取りやすく伝える。"
+    },
+    {
+      "id": "kw_pose_01",
+      "category": "pose",
+      "screen": "ピース！",
+      "script_text": "ピース！",
+      "text": "ピース！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_02",
+      "category": "pose",
+      "screen": "ダブルピース！",
+      "script_text": "ダブルピース！",
+      "text": "ダブルピース！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_03",
+      "category": "pose",
+      "screen": "ハート作って！",
+      "script_text": "ハートつくって！",
+      "text": "ハートつくって！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_04",
+      "category": "pose",
+      "screen": "指ハート！",
+      "script_text": "ゆびハート！",
+      "text": "ゆびハート！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_05",
+      "category": "pose",
+      "screen": "両手でハート！",
+      "script_text": "りょうてでハート！",
+      "text": "りょうてでハート！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_06",
+      "category": "pose",
+      "screen": "上目づかい！",
+      "script_text": "うわめづかい！",
+      "text": "うわめづかい！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_07",
+      "category": "pose",
+      "screen": "ほっぺに手！",
+      "script_text": "ほっぺに手！",
+      "text": "ほっぺに手！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_08",
+      "category": "pose",
+      "screen": "ほおづえ！",
+      "script_text": "ほおづえ！",
+      "text": "ほおづえ！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_09",
+      "category": "pose",
+      "screen": "横顔いこ〜",
+      "script_text": "よこがお、いこ〜！",
+      "text": "よこがおいこ！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_10",
+      "category": "pose",
+      "screen": "振り返って！",
+      "script_text": "ふりかえって！",
+      "text": "ふりかえって！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_11",
+      "category": "pose",
+      "screen": "ねこポーズ！",
+      "script_text": "ねこポーズ！",
+      "text": "ねこポーズ！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_12",
+      "category": "pose",
+      "screen": "うさ耳！",
+      "script_text": "うさみみ！",
+      "text": "うさみみ！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_13",
+      "category": "pose",
+      "screen": "ジャンプ！？",
+      "script_text": "ジャンプ！",
+      "text": "ジャンプ！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_14",
+      "category": "pose",
+      "screen": "変顔チャンス！",
+      "script_text": "へんがおチャンス！",
+      "text": "へんがおチャンス！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_15",
+      "category": "pose",
+      "screen": "キメ顔で！",
+      "script_text": "キメがおで！",
+      "text": "キメがおで！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_16",
+      "category": "pose",
+      "screen": "ウインク！",
+      "script_text": "ウインク！",
+      "text": "ウインク！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_17",
+      "category": "pose",
+      "screen": "投げキッス！",
+      "script_text": "なげキッス！",
+      "text": "なげキッス！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_18",
+      "category": "pose",
+      "screen": "考える人！",
+      "script_text": "かんがえるひと！",
+      "text": "かんがえるひと！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_19",
+      "category": "pose",
+      "screen": "びっくり顔！",
+      "script_text": "びっくりがお！",
+      "text": "びっくりがお！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_20",
+      "category": "pose",
+      "screen": "ぷんぷん顔！",
+      "script_text": "ぷんぷんがお！",
+      "text": "ぷんぷんがお！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_21",
+      "category": "pose",
+      "screen": "寝たふり！",
+      "script_text": "ねたふり！",
+      "text": "ねたふり！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_22",
+      "category": "pose",
+      "screen": "空を見上げて！",
+      "script_text": "そらを、みあげて！",
+      "text": "そらをみあげて！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_23",
+      "category": "pose",
+      "screen": "手をふって〜",
+      "script_text": "手をふって〜！",
+      "text": "手をふって！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_24",
+      "category": "pose",
+      "screen": "髪をふわっと！",
+      "script_text": "かみを、ふわっと！",
+      "text": "かみをふわっと！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_25",
+      "category": "pose",
+      "screen": "手でフレーム！",
+      "script_text": "手でフレーム！",
+      "text": "手でフレーム！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_26",
+      "category": "pose",
+      "screen": "グーであご！",
+      "script_text": "グーで、あご！",
+      "text": "グーであご！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_27",
+      "category": "pose",
+      "screen": "しゃがんで！",
+      "script_text": "しゃがんで！",
+      "text": "しゃがんで！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_28",
+      "category": "pose",
+      "screen": "背のびして！",
+      "script_text": "せのびして！",
+      "text": "せのびして！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_29",
+      "category": "pose",
+      "screen": "くるっと回って！",
+      "script_text": "くるっと、まわって！",
+      "text": "くるっとまわって！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_30",
+      "category": "pose",
+      "screen": "おすまし顔！",
+      "script_text": "おすましがお！",
+      "text": "おすましがお！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_31",
+      "category": "pose",
+      "screen": "大笑い！",
+      "script_text": "おおわらい！",
+      "text": "おおわらい！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_pose_32",
+      "category": "pose",
+      "screen": "ガッツポーズ！",
+      "script_text": "ガッツポーズ！",
+      "text": "ガッツポーズ！",
+      "max_seconds": 0.9,
+      "direction": "わくわくするポーズの呼びかけ。短く明瞭に、一息で素早く言い切る。"
+    },
+    {
+      "id": "kw_praise_01",
+      "category": "praise",
+      "screen": "かわいい〜！",
+      "script_text": "かわいい〜！",
+      "text": "かわいいっ！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_02",
+      "category": "praise",
+      "screen": "天才！",
+      "script_text": "てんさい！",
+      "text": "てんさい！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_03",
+      "category": "praise",
+      "screen": "最高〜！",
+      "script_text": "さいこう〜！",
+      "text": "さいこう！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_04",
+      "category": "praise",
+      "screen": "盛れてる！",
+      "script_text": "もれてる！",
+      "text": "もれてる！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_05",
+      "category": "praise",
+      "screen": "いいね〜！",
+      "script_text": "いいね〜！",
+      "text": "いいね！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_06",
+      "category": "praise",
+      "screen": "優勝！",
+      "script_text": "ゆうしょう！",
+      "text": "ゆうしょう！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_07",
+      "category": "praise",
+      "screen": "映え〜！",
+      "script_text": "ばえ〜！",
+      "text": "ばえ！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_08",
+      "category": "praise",
+      "screen": "好き！",
+      "script_text": "すき！",
+      "text": "すき！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_09",
+      "category": "praise",
+      "screen": "奇跡の1枚！",
+      "script_text": "きせきの、いちまい！",
+      "text": "きせきのいちまい！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_10",
+      "category": "praise",
+      "screen": "アイドルかな？",
+      "script_text": "アイドルかな？",
+      "text": "アイドルかな？",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_11",
+      "category": "praise",
+      "screen": "モデルさん？",
+      "script_text": "モデルさん？",
+      "text": "モデルさん？",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_12",
+      "category": "praise",
+      "screen": "100点！",
+      "script_text": "ひゃくてん！",
+      "text": "ひゃくてん！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_13",
+      "category": "praise",
+      "screen": "世界一！",
+      "script_text": "せかいいち！",
+      "text": "せかいいち！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_14",
+      "category": "praise",
+      "screen": "尊い…！",
+      "script_text": "とうとい〜！",
+      "text": "とうとい！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_15",
+      "category": "praise",
+      "screen": "きゅん！",
+      "script_text": "きゅん！",
+      "text": "きゅん！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_16",
+      "category": "praise",
+      "screen": "ナイスポーズ！",
+      "script_text": "ナイスポーズ！",
+      "text": "ナイスポーズ！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_17",
+      "category": "praise",
+      "screen": "神ってる！",
+      "script_text": "かみってる！",
+      "text": "かみってる！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_18",
+      "category": "praise",
+      "screen": "完璧〜！",
+      "script_text": "かんぺき〜！",
+      "text": "かんぺき！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_19",
+      "category": "praise",
+      "screen": "表紙いけるよ！",
+      "script_text": "ひょうし、いけるよ！",
+      "text": "ひょうしいけるよ！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    },
+    {
+      "id": "kw_praise_20",
+      "category": "praise",
+      "screen": "もう1枚いこ！",
+      "script_text": "もういちまい、いこ！",
+      "text": "もういちまいいこ！",
+      "max_seconds": 0.9,
+      "direction": "相手のポーズに本気で喜び、勢いよく褒める。短い掛け声のリズム。"
+    }
+  ]
+}
